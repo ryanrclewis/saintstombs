@@ -3059,8 +3059,7 @@ Kolegiata Wniebowzięcia Najświętszej Maryi Panny
 
 Wadowice, Lesser Poland Voivodeship
 
-Cmentarzu parafialnym w Wadowicach, kwatera karmelitańska (local
-cemetery, Carmelite quarter)
+- Cmentarzu parafialnym w Wadowicach, kwatera karmelitańska (local cemetery, Carmelite quarter)
 
   - Servant of God Stanisław (Rudolf od Przebicia Serca św. Teresy/Rudolf of the Piercing of the Heart of St. Teresa) Warzecha, OCD, priest, d. 2/27/1999
 
@@ -3115,7 +3114,7 @@ Warsaw
 
   - Servant of God Franciszka od Ogrójca (née Maria Aniela( Witkowska, CSNI, foundress, d. 10/26/1895 (plot 170-6-4)
 
-- Solec Cemetery
+- Cmentarz na Solcu/Cmentarz Solecki/Solec Cemetery (Solec 33)
 
   - Bl. Jozef Stanek, priest/martyr, 9/23 & 6/12
 
