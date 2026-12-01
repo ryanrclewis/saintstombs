@@ -2372,8 +2372,7 @@ http://www.pilgrimage-poland.eu/en/pilgrim\--routes\--saints\--krakow
 
   - Ven. Jerzy Ciesielski, layman, d. 10/9/1970
 
-- Kościół św. Augustyna i św. Jana Chrzciciela w Krakowie/Church of St.
-  Augustine and St. John the Baptist in Krakow
+- Kościół św. Augustyna i św. Jana Chrzciciela w Krakowie/Church of St. Augustine and St. John the Baptist in Krakow
 
   - Bl. Bronisława/Bronislava of Poland, abbess, 8/29
 
@@ -2475,12 +2474,11 @@ http://www.pilgrimage-poland.eu/en/pilgrim\--routes\--saints\--krakow
 
 Krościenko nad Dunajcem, Powiat nowotarski, Województwo małopolskie
 
-Kościół parafialny Chrystusa Dobrego Pasterza w Krościenku nad Dunajcem
+- Kościół parafialny Chrystusa Dobrego Pasterza w Krościenku nad Dunajcem
 
   - Ven. Franciszek Blachnicki, priest, 2/27/1987
 
-Krzydlinie Małej/Krzydlinie Mała (German Klein Kreidel), Wołów Commune,
-Wołów County, Lower Silesian Voivodeship
+Krzydlinie Małej/Krzydlinie Mała (German Klein Kreidel), Wołów Commune, Wołów County, Lower Silesian Voivodeship
 
 - Cmentarz (Cemetery)
 
@@ -2498,23 +2496,19 @@ Kwidzyn (aka, Marienwerder), Kwidzyn County, Pomeranian Voivodeship
 
 - ???
 
-  - St. Dorothy of Montau, widow, nun, 10/30 (probably at the city's
-    cathedral) (relics lost, probably due to the Reformation)
+  - St. Dorothy of Montau, widow, nun, 10/30 (probably at the city’s cathedral) (relics lost, probably due to the Reformation)
 
 Łabunie, Zamość County, Lublin Voivodeship
 
-- Cmentarz rodziny Szeptyckich/Szeptycki family cemetery (the property of
-  the Franciscan Missionaries of Mary/Franciszkanki misjonarki)
+- Cmentarz rodziny Szeptyckich/Szeptycki family cemetery (the property of the Franciscan Missionaries of Mary/Franciszkanki misjonarki)
 
   - Bl. Stanisław Kostka Starowieyski, lay martyr, 6/4
 
 Laski, Izabelin, warszawski zachodni district, Masovian voivodeship
 
-Ośrodka Szkolno-Wychowawczego dla Dzieci Niewidomych im. Róży Czackiej w
-Laskach/Róża Czacka Educational and Upbringing Center for Blind Children
+- Ośrodka Szkolno-Wychowawczego dla Dzieci Niewidomych im. Róży Czackiej w Laskach/Róża Czacka Educational and Upbringing Center for Blind Children
 
-  - Bl. Elżbieta (née Róża) Czacka, noblewoman, religious/foundress, 5/15
-    (in the chapel/Kaplica Matki Bożej Anielskiej)
+  - Bl. Elżbieta (née Róża) Czacka, noblewoman, religious/foundress, 5/15 (in the chapel/Kaplica Matki Bożej Anielskiej)
 
 - ???
 
@@ -2914,12 +2908,11 @@ Przasnysz, Przasnysz Gmina, Przasnysz County, Masovian voivodeship
 
 - Kościół św. Anny i Jakuba/Kościół Pasjonistyczny/Passionist church
 
-  - Ven. Bernard od Matki Pięknej Miłości (nee Zygmunt) Kryszkiewicz, CP,
-    priest, d. 7/7/1945
+  - Ven. Bernard od Matki Pięknej Miłości (nee Zygmunt) Kryszkiewicz, CP, priest, d. 7/7/1945
 
 Przemysl (Przemyśl), Powiat city/county, Subcarpathian Voivodeship
 
-Bazylika Archikatedralna pod wezwaniem Jana Chrzciciela
+- Bazylika Archikatedralna pod wezwaniem Jana Chrzciciela
 
   - Bl. Jan Wojciech Balicki/John Adalbert Balicki, priest, 3/15
 
@@ -2931,24 +2924,27 @@ Bazylika Archikatedralna pod wezwaniem Jana Chrzciciela
 
   - Bl. August Czartoryski, Duke of Vista Alegre, priest, 4/8
 
-Ratowie, Gmina Radzanów administrative district, Mława County, Masovian
-Voivodeship
+Radom, powiat Radomski, Radom County, Masovian Voivodeship
 
-Sanktuarium św. Antoniego
+- Church of Our Lady of Czestochowa/Kościół Matki Bożej Częstochowskiej (ul. Stanisława Wernera 57)
+
+  - Diecezjalne Sanktuarium bł. Michaela McGivneya/Diocesan Shrine of Bl. Michael McGivney
+
+Ratowie, Gmina Radzanów administrative district, Mława County, Masovian Voivodeship
+
+- Sanktuarium św. Antoniego
 
   - Bl. Bolesława Maria Lament, foundress, 1/29
 
 Rogoźnica, Strzegom Gmina, Świdnica County, Lower Silesian Voivodeship
 
-Gross-Rosen Concentration Camp
+- Gross-Rosen Concentration Camp
 
   - Bl. Wladyslaw Bladzinski, priest/martyr, 9/8
 
-Sandomierz, Sandomierz County, Świętokrzyskie Voivodeship, southeast
-Poland
+Sandomierz, Sandomierz County, Świętokrzyskie Voivodeship, southeast Poland
 
-- Bazylika katedralna Narodzenia NMP w Sandomierzu (Cathedral Basilica of
-  the Nativity of the Blessed Virgin Mary)
+- Bazylika katedralna Narodzenia NMP w Sandomierzu (Cathedral Basilica of the Nativity of the Blessed Virgin Mary)
 
   - Servant of God Piotr Gołębiowski, bishop, d. 11/2/1980
 
@@ -3066,9 +3062,7 @@ Wadowice, Lesser Poland Voivodeship
 Cmentarzu parafialnym w Wadowicach, kwatera karmelitańska (local
 cemetery, Carmelite quarter)
 
-  - Servant of God Stanisław (Rudolf od Przebicia Serca św. Teresy/Rudolf of
-    the Piercing of the Heart of St. Teresa) Warzecha, OCD, priest, d.
-    2/27/1999
+  - Servant of God Stanisław (Rudolf od Przebicia Serca św. Teresy/Rudolf of the Piercing of the Heart of St. Teresa) Warzecha, OCD, priest, d. 2/27/1999
 
 Warsaw
 
@@ -3076,9 +3070,7 @@ Warsaw
 
   - Ven. August Józef Hlond, SDB, cardinal, d. 10/22/1948
 
-  - Bl. Sigimondo Felice Felinski (aka, Sigmund Felix Felinski; Sigismondo
-    Felice Felinski; Sigismond Felix Felinski; Zygmunt Szczesny Felinski;
-    Zygmunt Szczêsny Feliñski), bishop, 9/17
+  - St. Zygmunt Szczęsny Feliński/Zygmunt Szczêsny Feliñski/Sigmund Felix Felinski, archbishop, 9/17
 
   - Bl. Stefan Wyszyński, cardinal, 5/28
 
@@ -3100,8 +3092,7 @@ Warsaw
 
   - Ven. Bernard Alojzy Łubieński, CSsR, priest, "the Apostle of Poland," d. 9/10/1933
 
-- Kościół św. Marcina/St. Martin Church (ulica Piwna 9/11, 00-265 Warszawa
-  in Old Town)
+- Kościół św. Marcina/St. Martin Church (ulica Piwna 9/11, 00-265 Warszawa in Old Town)
 
   - Ven. Władysław Korniłowicz, priest, d. 9/26/1946
 
@@ -3116,12 +3107,13 @@ Warsaw
 
 - Nowym cmentarzu na Służewie/the new cemetery in Służewo in Warsaw
 
-  - Bl. Maksymilian Binkiewicz, priest/martyr, 6/24 (empty, symbolic grave
-    only since he was killed at Dachau)
+  - Bl. Maksymilian Binkiewicz, priest/martyr, 6/24 (empty, symbolic grave     only since he was killed at Dachau)
 
-- Cmentarzu Powązkowskim/Powązki Cemetery
+- Cmentarzu Powązkowskim/Cmentarz Powązkowski/Powązki Cemetery
 
   - Bl. Edward Detkens, priest/martyr, 10/10 (empty, symbolic grave only since he was killed at Dachau)
+
+  - Servant of God Franciszka od Ogrójca (née Maria Aniela( Witkowska, CSNI, foundress, d. 10/26/1895 (plot 170-6-4)
 
 - Solec Cemetery
 
