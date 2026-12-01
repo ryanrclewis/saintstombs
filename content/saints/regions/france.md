@@ -141,19 +141,37 @@ Andlau, Obernai canton, Sélestat-Erstein arrondissement, Bas-Rhin department, G
 Angers
 
 - Cathédrale Saint-Maurice d'Angers/Cathedral of St. Maurice
+
   - St. Maurille/Maurilius of Angers, bishop, 9/13
+
   - The fresco cycle of the life of St. Maurille
-- Abbey of St. Aubin
+
+- Abbey of St. Aubin (the abbey is in ruins; only the belltower remains)
+
   - St. Aubin (aka, Albinus), abbot/bishop, 3/1
+
   - St. Clair of Nantes, bishop, 10/10
-  - St. Gerard de Bazonches, 11/4 (**DBL CHECK! MAY NOT BE HERE**)
+
+  - St. Gerard de Bazonches, 11/4 
+
 - Abbaye de Saint Serge, Ave. Marie Talent (Abbey of St. Sergius)
+
   - St. Brieuc (aka, Brioc, Briocus, Bru), 5/1
+
   - St. Godebert of Angers, bishop, 5/4
+
 - Church of St. Jean le Baptiste
+
   - St. Licinius (aka, Lesin), bishop, 2/13
+
 - Maison Mère des Sœurs du Bon Pasteur/Motherhouse of the Sisters of the Good Shepherd
+
   - St. Marie-Euphrasie Pelletier, foundress, 4/24
+
+- La chapelle des Servantes des Pauvres/Chapel of the Servants of the Poor (49 bis rue Parmentier)
+
+  - Servant of God Camille (née Désiré Camille) Leduc, OSB, priest, d. 12/27/1895
+
 - ???
   - Bl. André Fardeau, priest/martyr, 8/24
   - Bl. Anne Hmard, 1/2
@@ -1004,6 +1022,7 @@ Carpentras, Vaucluse department, Provence-Alpes-Côte d'Azur region
 Castelnau-d'Estrétefonds, Toulouse arrondissement, Haute-Garonne department, Occitanie region
 
 - Église Saint-Martin de Castelnau-d'Estrétefonds
+
   - St. Déodat/Dié/Deodatus of Saint-Diè, bishop, 6/19 & 7/8 (reliquary)
 
 Castres, Tarn department, Occitanie region
@@ -1015,6 +1034,10 @@ Castres, Tarn department, Occitanie region
 - Cimetière du Couvent Bleu (11 avenue Émilie-de-Villeneuve)
 
   - St. Jeanne-Émilie de Villeneuve, foundress, 10/2
+
+- Cimetière Saint-Roch de Castres (23 Avenue René Cassin)
+
+  - Servant of God Paul Ginhac, SJ, priest, d. 1/10/1895
 
 Cateri, Haute-Corse department, Corsica
 
@@ -2952,10 +2975,15 @@ Nancy
 Nantes, Loire-Atlantique department
 
 - Cathedral
+
   - St. Gohard and companions, bishop and fellow martyrs, 6/25 (relics only)
+
 - ???
+
   - St. Clarus of Nantes, bishop, 10/10
+
   - St. Eumelius II of Nantes, bishop, 3/28
+
   - St. Felix of Nantes, bishop, 1/6 & 7/7
 
 Narbonne, Aude department, Languedoc-Roussillon Region
@@ -2967,18 +2995,27 @@ Narbonne, Aude department, Languedoc-Roussillon Region
 - Mercedarian convent of Sainte-Marie
   - Bl. Dionysius/Denis of Semur, O. de M., friar, 5/27 (died here; is he buried here?)
   - Bl. Pierre Amelius, religious (possibly at the Mercedarian convent, Couvent de Sainte-Marie), 11/6
+
+- Abbaye de Fontfroide (laicized) (Route départementale 613; also written D613)
+
+  - Servant of God Marie-Jean (née Louis) Léonard, O.Cist., d. 11/12/1895 (As of May 2026, there are talks to bring his remains to the Basilica of Saint-Paul-Serge)
+
 - ???
+
   - St. Rustique/Rusticus de Narbonne, bishop, 10/26
 
 Niederhaslach, Molsheim arrondissement, Bas-Rhin district, Alsace department, Grand-Est region
 
 - Collégiale Saint-Florent de Niederhaslach/Collegiate Church of St. Florentius
+
   - St. Florentius of Strasbourg, bishop, 11/7
 
 Nesle-la-Reposte, Épernay arrondissement, Marne department, Grand Est region
 
 - Abbey church
+
   - St. Balda, abbess, 12/9
+
   - St. Blanchard/Blanchard/Blanquart, unknown, 3/10
 
 Neufchâteau, Vosges department, Grand Est region
