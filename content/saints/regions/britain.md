@@ -1051,6 +1051,12 @@ Lastingham, Ryedale district, North Yorkshire
 
   - St. Cedd/Cedda, OSB, abbot/bishop/monk, 1/7 or 10/26 (crypt)
 
+Launceston, Cornwall County, South West region
+
+- St. Cuthbert Mayne RC Church (21 Mayne Close, St Stephen’s Hill)
+
+  - St. Cuthbert Mayne, priest/martyr, 11/30 (skull only)
+
 Leeds
 
 - St. Anne Catholic Cathedral
