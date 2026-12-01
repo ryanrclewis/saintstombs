@@ -1276,6 +1276,12 @@ Kitgum, Kitgum District, Acholi sub-region, Northern Region
 
   - Bl. Jildo Irwa, martyr, 10/18
 
+Kampala, Rubaga Division
+
+- Nabulagala/Mapeera-Nabulagala Catholic Parish/St. John the Baptist Mapeera-Nabulagala Church (Nabulagala Road; near the Kasubi Tombs)(0.3245° N, 32.5454° E)
+
+  - Servant of God Amans Delmas, MAfr, religious, d. 1/18/1895
+
 Kitovu Village, Masaka, Masaka District, Buganda Region
 
 - Kitovu Cathedral
