@@ -2981,15 +2981,21 @@ Cernusco sul Naviglio, Province of Milan, Lombardia region
 
   - Bl. Luigi Biraghi, founder, 8/11
 
-Madonna del Divin Pianto
+- Madonna del Divin Pianto
 
-Madonna of the Divine Lament apparition site, 2/23
+  - Madonna of the Divine Lament apparition site, 2/23
 
-Cerqueto, frazione of Marsciano, Province of Perugia, Umbria region
+Cerqueto, Marsciano *frazione*, Province of Perugia, Umbria region
 
 - ???
 
   - Bl. Giacomo da Cerqueto, OSA, priest, 4/17
+
+Cerreto Sannita, Province of Benevento, Campania region
+
+- Cattedrale della Santissima Trinità di Cerreto Sannita (Piazza Luigi Sodo, 2)
+
+  - Ven. Luigi Sodo, bishop, d. 7/30/1895 (incorrupt)(Cappella del Santissimo Sacramento/Chapel of the Blessed Sacramento)
 
 Certaldo, Province of Firenze, Toscana region
 
@@ -10522,8 +10528,9 @@ the Child Jesus
 
 - Basilica of Sant'Andrea delle Fratte
 
-  - Servant of God Pio (née Pio Stanislao) Dellepiane, OM, priest, d.
-    12/12/1976
+  - Servant of God Pio (née Pio Stanislao) Dellepiane, OM, priest, d. 12/12/1976
+
+  - Site of the miraculous conversion of Alphonse Ratisbonne, formerly anti-Catholic, wealthy atheist Jewish banker, who became a Catholic, later a priest and founder of a religious order with his brother Théodore.
 
 - Sant'Andrea al Quirinale
 
@@ -14398,8 +14405,7 @@ Venice (Venezia)
 
 - Santa Maria dell'Assunta (on Torcello)
 
-  - St. Heliodorus (Probably former bishop of Altinum, a nearby town that's
-    since disappeared. If so, his feast is July 3.)
+  - St. Heliodorus (Probably former bishop of Altinum, a nearby town that's since disappeared. If so, his feast is July 3.)
 
 - Santi Maria e Donato
 
@@ -14427,8 +14433,7 @@ Venice (Venezia)
 
   - St. Lorenzo/Laurence Giustiniani, archbishop, 1/8
 
-  - St. Magnus of Citta Nuova, 10/6 (former resting place, no relics may be
-    here)
+  - St. Magnus of Citta Nuova, 10/6 (former resting place, no relics may be here)
 
 - San Rocco
 
@@ -14451,6 +14456,10 @@ Venice (Venezia)
   - St. Athanasius, patriarch of Alexandria, 5/2
 
   - St. Tarasius of Constantinople, patriarch, 2/18
+
+- Monastero di San Francesco del Deserto (Isola S. Francesco Del Deserto)
+
+  - Ven. Bernardino da Portogruaro (née Giuseppe) Dal Vago, OFM, archbishop, d. 5/7/1895 (Cappella del Sacro Cuore, detta Cappella di Padre Bernardino/Chapel of the Sacred Heart, known as the Chapel of Father Bernardino)
 
 - Casa Madre/Motherhouse of Pia Opera di Santa Dorotea (Institute of the Teaching Sisters of Saint Dorothy)
 
