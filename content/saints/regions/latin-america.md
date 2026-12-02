@@ -4,7 +4,7 @@ Almagro, Buenos Aires autonomous city
 
 - ???
 
-  - Servant of God Martha Pereyra Iraola, RSCJ, religious, d. 8/25/1998 (she died here, but where is she buried)
+  - Servant of God Martha Pereyra Iraola, RSCJ, religious, d. 8/25/1998 (she died here, but where is she buried?)
 
 Añatuya, Province of Santiago del Estero
 
