@@ -460,7 +460,7 @@ Baependi, Minas Gerais state
 
 - Our Lady of Conception Sanctuary/ Santuário de Nossa Senhora Conceição
 
-  - Bl. Francisca de Paula de Jesus Isabel, consecrated laywoman, 6/14
+  - Bl. Francisca de Paula de Jesus Isabel (aka, Nhá Chica), consecrated laywoman, 6/14
 
 Barbacena, Município de Barbacena, Minas Gerais state
 
