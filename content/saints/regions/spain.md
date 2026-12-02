@@ -3035,40 +3035,35 @@ Garraf, Province of Barcelona, Catalonia autonomous community
     Forton de Cascajares, OCD, priest/martyr, 10/10 (thrown into the sea at
     the "Mala Dona" pass)
 
-Genovés, La Costera comarca, Province of Valencia, Valencian autonomous
-community
+Genovés, La Costera comarca, Province of Valencia, Valencian autonomous community
 
-Cementerio de Genovés
+- Cementerio de Genovés
 
-  - Bl. Berardo de Lugar Nuevo de Fenollet (née José Bleda Grau), OFM Cap.,
-    religious/martyr, 9/4 (body unidentifiable)
+  - Bl. Berardo de Lugar Nuevo de Fenollet (née José Bleda Grau), OFM Cap., religious/martyr, 9/4 (body unidentifiable)
 
 - ???
 
   - Bl. José María Segura Panadés, priest/martyr, 9/11
 
-Gerona/Girona, Gironès comarca, Province of Girona, Catalonia autonomous
-region
+Gerona/Girona, Gironès comarca, Province of Girona, Catalonia autonomous region
 
 - Iglesia Dominicana/Església Dominicana/Dominican church
 
   - Bl. Dalmatius Moner, OP, Dominican friar, 9/24
 
-Monasterio de San Daniel
+- Monasterio de San Daniel
 
   - St. Daniel of Girona, hermit/martyr, 4/29
 
-Basílica de San Félix
+- Basílica de San Félix
 
   - St. Félix de Gerona, evangelist/martyr, 6/23
 
   - St. Narcissus of Girona, bishop, 10/29
 
-Capella de la casa mare de les Filles de Sant Josep/Capilla de la casa
-madre de las Hijas de San José
+- Capella de la casa mare de les Filles de Sant Josep/Capilla de la casa madre de las Hijas de San José
 
-  - Servant of God Francesc Xavier Butinyà i Hospital, SJ, priest/founder,
-    d. 12/18/1899
+  - Servant of God Francesc Xavier Butinyà i Hospital, SJ, priest/founder,     d. 12/18/1899
 
 - ???
 
@@ -3076,10 +3071,9 @@ madre de las Hijas de San José
 
   - Ven. María Rosa Teresa Gay Tibau, foundress, d. 3/18/1884
 
-Gerri de la Sal, Pallars Sobirá region, Province of Lleida, Catalonia
-autonomous community
+Gerri de la Sal, Pallars Sobirá region, Province of Lleida, Catalonia autonomous community
 
-Santa Maria de Gerri
+- Santa Maria de Gerri
 
   - St. Ot/Odo/Odón of Urgell, bishop, 7/7
 
@@ -3089,21 +3083,18 @@ Getafe, Community of Madrid
 
   - St. María Maravillas Pidal y Chico de Guzman, religious/mystic, 12/11
 
-Ermita de Nuestra Señora de Los Ángeles
+- Ermita de Nuestra Señora de Los Ángeles
 
   - Servant of God Francisco José Pérez Fernández-Golfín, bishop, d.
     2/24/2004
 
 Getafe, Cerro de los Ángeles hill, Community of Madrid
 
-- Monasterio de las Carmelitas Descalzas de Getafe/Carmelite Monastery
-  (Calle del Cerro de los Ángeles, 1)
+- Monasterio de las Carmelitas Descalzas de Getafe/Carmelite Monastery (Calle del Cerro de los Ángeles, 1)
 
-  - Servant of God María Josefa del Corazón de Jesús (née María Isabel
-    Trinidad) Marco Garmendia, OCD, religious, d. 10/2/2004
+  - Servant of God María Josefa del Corazón de Jesús (née María Isabel Trinidad) Marco Garmendia, OCD, religious, d. 10/2/2004
 
-Gibralgalía/Sierra de Gibralgalía, Province of Málaga, Andalucia
-autonomous community
+Gibralgalía/Sierra de Gibralgalía, Province of Málaga, Andalucia autonomous community
 
 - Iglesia de la Sierra de Gibralgalía (Cam. de Gibralgalía, 6)
 
@@ -3114,31 +3105,27 @@ Gibraltar (colony of the United Kingdom)
 
 - Santuario de Nuestra Señora de Europa
 
-Nuestra Señora de Europa/Our Lady of Europe, 5/5
+	- Nuestra Señora de Europa/Our Lady of Europe, 5/5
 
 Gijón/Gijon, Province of Asturias, Asturias autonomous community
 
-- Parroquia de San Vicente de Paul/Church of the Vincentian Order (C.
-  Leoncio Suárez, 62, Centro)
+- Parroquia de San Vicente de Paul/Church of the Vincentian Order (C. Leoncio Suárez, 62, Centro)
 
   - Bl. Amado García Sánchez, CM, priest/martyr, 10/24 & 11/6
 
-- Iglesia de San Francisco de Asís/Church of St. Francis of Assisi (Calle
-  de San Francisco, s/n)
+- Iglesia de San Francisco de Asís/Church of St. Francis of Assisi (Calle de San Francisco, s/n)
 
-  - Bl. Eusebio de Saludes (née Ezequiel) Prieto Otero, OFM Cap.,
-    religious/martyr, 8/14
+  - Bl. Eusebio de Saludes (née Ezequiel) Prieto Otero, OFM Cap., religious/martyr, 8/14
 
 - Iglesia San José de Gijón
 
   - Bl. José Lles y Segarra, priest/martyr, 9/27
 
-Cementerio de Cearas
+- Cementerio de Cearas
 
-  - Bl. Domitilo de Ayoó (née Felipe Llamas Barrero), OFM Cap.,
-    priest/martyr, 9/6
+  - Bl. Domitilo de Ayoó (née Felipe Llamas Barrero), OFM Cap., priest/martyr, 9/6
 
-Cementerio de Gijón
+- Cementerio de Gijón
 
   - Bl. Amadeo García Sánchez, CM, priest/martyr, 10/31
 
@@ -3323,16 +3310,13 @@ Griñón, Province of Madrid, Madrid autonomous community
 Guadalcanal, Sierra Norte de Sevilla comarca, Province of Seville,
 Andalusia autonomous community
 
-Capilla funeraria de los sacerdotes en el cementerio de
-Guadalcanal/Priests\' funeral chapel in the Guadalcanal cemetery
+- Capilla funeraria de los sacerdotes en el cementerio de Guadalcanal/Priests\' funeral chapel in the Guadalcanal cemetery
 
   - Bl. Pedro Carballo Corrales, priest/martyr, 8/6
 
-Guadalajara, La Alcarria comarca, Province of Guadalajara, Castilla-La
-Mancha region
+Guadalajara, La Alcarria comarca, Province of Guadalajara, Castilla-La Mancha region
 
-- Iglesia del monasterio de San José de las carmelitas descalzas de
-  Guadalajara.
+- Iglesia del monasterio de San José de las carmelitas descalzas de Guadalajara.
 
   - Bl. Teresa del Niño Jesús y de San Juan de la Cruz (née Eusebia García y
     García), OCD, religious/martyr, 7/24 & 11/6
@@ -3576,7 +3560,7 @@ Jaca, Province of Huesca, Aragon autonomous region
   - St. Indaletius/Indalecio of Urci, missionary, 5/15 (relics only; high
     altar)
 
-Jaén, Province of Jaén, Andalusia region
+Jaén, Province of Jaén/Jaen, Andalusia autonomous community
 
 - Catedral de la Asunción de Jaén/Cathedral
 
@@ -3584,14 +3568,15 @@ Jaén, Province of Jaén, Andalusia region
 
   - Bl. Félix Pérez Portela, priest/martyr, 8/12
 
-  - Bl. Manuel Basulto Jiménez, bishop/martyr, 8/12
+  - Bl. Manuel Basulto Jiménez, bishop/martyr, 8/12 (Chapel of the Tabernacle)
+
+  - Bl. Ramón Ruiz Pérez, seminarian/martyr, 11/6 (Chapel of the Tabernacle)
 
 Jerez de la Frontera, Province of Cádiz, Andalusia region
 
 - Shrine of St. Juan Grande
 
-  - Servant of God Adrián del Cerro Sánchez, OH, religious/almoner, d.
-    8/8/2015
+  - Servant of God Adrián del Cerro Sánchez, OH, religious/almoner, d. 8/8/2015
 
   - St. Juan Grande Román, OH, religious, 6/3
 
@@ -4473,6 +4458,12 @@ Monasterio de San Alonso de Orozco (C. de la Granja, 9, Chamberí)
 
   - Bl. Guadalupe Ortiz de Landázuri Fernández de Heredia, laywoman, 7/16
 
+- Seminario Conciliar de la Inmaculada y San Dámaso/Seminario Conciliar de Madrid/Seminary of Madrid (Calle de San Buenaventura, 9)
+
+  - Bl. Ángel Trapero Sánchez-Real, b. seminarian/martyr, 11/6 (el altar de san Dámaso/altar of Saint Damasus)
+
+  - Bl. Mariano Arrizabalaga Español, seminarian/martyr, 11/6
+
 - Claustro de las Monjas Trinitarias/Cloister of the Trinitarian Nuns
 
   - St. Juan de Mata/John of Matha, OSsT, priest/founder, 2/8 or 12/17
@@ -4859,16 +4850,15 @@ Madrid, Aravaca neighborhood, Madrid autonomous community
 
 - ???
 
-  - Bl. Aurelia (née Clementina Francisca) Arambarri Fuente,
-    religious/martyr, 12/8
+  - Bl. Aurelia (née Clementina Francisca) Arambarri Fuente, religious/martyr, 12/8
 
   - Bl. Aurora (née Justa) Lopez Gonzalez, religious/martyr, 12/7
 
-  - Bl. Daria (née Josefa Engracia) Andiarena Sagaseta, religious/martyr,
-    12/7
+  - Bl. Daria (née Josefa Engracia) Andiarena Sagaseta, religious/martyr, 12/7
 
-  - Bl. Pedro Artolozaga Mellique, SDB, seminarian/martyr, 10/2 (he was
-    killed here; was he buried here?)
+  - Bl. Miguel Talavera Sevilla, seminarian/martyr, 11/6
+
+  - Bl. Pedro Artolozaga Mellique, SDB, seminarian/martyr, 10/2 (he was killed here; was he buried here?)
 
 Madrid, Atocha district, Madrid autonomous community
 
@@ -4979,6 +4969,8 @@ Madrid, Fuencarral-El Pardo (aka, Montecarmelo) neighborhood, Madrid autonomous 
 - Cementerio de Fuencarral (Av. de Montecarmelo, 10; tel. 915 108 469)
 
   - Bl. Donato Jiménez Bibiano, CSsR, priest/martyr, 9/18 (buried in a common grave)
+
+  - Bl. Ignacio Aláez Vaquero, seminarian/martyr, 11/6 (common grave; buried with his father Evelio, who was not beatified)
 
 Madrid, Hortaleza district, Madrid autonomous community
 
@@ -6266,8 +6258,7 @@ Paracuellos de Jarama, Comunidad Autónoma de Madrid
 
   - Bl. Constantino Malumbres Francés, OSA, priest/martyr, 11/30
 
-  - Bl. Crescencio García Pobo, TC, 10/3 ("murdered in the Aravaca
-    cemetery")
+  - Bl. Crescencio García Pobo, TC, 10/3 ("murdered in the Aravaca cemetery")
 
   - Bl. Daciano (née Juan Antonio) de Bengoa Larrinaga, FSC,
     religious/martyr, 11/27
