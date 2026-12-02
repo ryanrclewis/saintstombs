@@ -16,7 +16,7 @@ Apóstoles, Province of Misiones
 
 - ???
 
-  - Servant of God Софронія/Sofronia/ (née Серафіна/Serafina) Ерделі/Erdely, OSBM, religious, d. 10/14/1961
+  - Servant of God Софронія/Sofronia/(née Серафіна/Serafina) Ерделі/Erdely, OSBM, religious, d. 10/14/1961
 
 Buenos Aires, Ciudad Autónoma de Buenos Aires, Capital Federal
 
