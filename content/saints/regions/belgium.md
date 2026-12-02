@@ -836,7 +836,7 @@ Saint-Ghislain, Hainault
 
   - St. Maurontius of Douai, OSB, abbot/deacon, 5/5 (skull only)
 
-Saint-Hubert, Neufchâteau arrondissement, Luxembourg province, Wallonia
+Saint-Hubert, Neufchâteau arrondissement, Luxembourg Province, Wallonia
 region
 
 - ???
@@ -1077,3 +1077,9 @@ Echternach, Canton of Echternach
 - Abtei Iechternach/Abbey of Echternach
 
   - St. Willibrord of Echternach, bishop, 11/7 (relics)
+
+Stad Lëtzebuerg, Quartier Lampertsbierg
+
+- Nikloskierfecht/Cimetière Notre-Dame (Liebfrauenfriedhof)
+
+  - Servant of God Maria Dominika Klara vom hl. Kreuz (née Ann) Moes, OCH, religious/stigmatist/mystic, d. 2/24/1895 (her cause is likely dead)
