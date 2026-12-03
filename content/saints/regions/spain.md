@@ -6171,15 +6171,13 @@ Paracuellos de Jarama, Comunidad Autónoma de Madrid
 
   - Bl. Eduardo Bautista Jiménez, OH, religious/martyr, 7/30 & 11/28
 
-  - Bl. Floriano Félix (née Emiliano) Santamaría Angulo, FSC,
-    religious/martyr, 11/30 (buried in a common grave)
+  - Bl. Floriano Félix (née Emiliano) Santamaría Angulo, FSC, religious/martyr, 11/30 (buried in a common grave)
 
   - Bl. Francisco Morquillas, martyr
 
   - Bl. Guillermo Llop y Gayá, martyr
 
-  - Bl. Hilario (née Antonio Hilario) Delgado Vílchez, OH, religious/martyr,
-    7/30 & 11/28
+  - Bl. Hilario (née Antonio Hilario) Delgado Vílchez, OH, religious/martyr, 7/30 & 11/28
 
   - Bl. Isidoro Martínez Izquierdo, OH, novice/martyr, 7/30 & 11/28
 
@@ -6219,10 +6217,15 @@ Paracuellos de Jarama, Comunidad Autónoma de Madrid
   - Bl. Román (née Rafael) Touceda y Fernández, OH, religious/martyr, 7/30 &
     11/30
 
+- Cementerio de los Mártires de Paracuellos (C. de los Mártires de Paracuellos)
+
+  - Bl. Antonio Moralejo Fernández-Shaw, seminarian/martyr, 11/6 
+
+  - Bl. Liberato Moralejo Juan, layman/martyr/Antonio’s father, 11/6
+
 - ???
 
-  - Bl. Adalberto Juan (née Vicente) Angulo García, FSC,
-    religious/martyr11/30
+  - Bl. Adalberto Juan (née Vicente) Angulo García, FSC, religious/martyr11/30
 
   - Bl. Agustín Renedo Martín, OSA, priest/martyr, 11/30
 
@@ -7427,19 +7430,15 @@ Santiago de Compostela
 
   - St. Pedro de Mezonzo, bishop, 9/10
 
-San Isidro de Dueñas, El Cerrato comarca, Province of Palencia, Castilla
-y León autonomous community
+San Isidro de Dueñas, El Cerrato comarca, Province of Palencia, Castilla y León autonomous community
 
-Monasterio de San Isidro de Dueñas/Abadia San Isidro de Dueñas
+- Monasterio de San Isidro de Dueñas/Abadia San Isidro de Dueñas
 
   - St. María Rafael (nee Rafael) Arnáiz Barón, monk, 4/26
 
-San Lorenzo de El Escorial, Metropolitan City of Madrid, Madrid
-autonomous community
+San Lorenzo de El Escorial, Metropolitan City of Madrid, Madrid autonomous community
 
-- Basílica de la Santa Cruz del Valle de los Caídos/Basilica of the Holy
-  Cross of the Valley of the Fallen (Carretera de Guadarrama/El Escorial,
-  s/n)
+- Basílica de la Santa Cruz del Valle de los Caídos/Basilica of the Holy Cross of the Valley of the Fallen (Carretera de Guadarrama/El Escorial, s/n)
 
   - Bl. Antonio Martínez López, priest/martyr, 9/29
 
@@ -7481,8 +7480,7 @@ Sanlúcar la Mayor, El Aljarafe comarca, Province of Seville
   - Ven. Maria Dolores Romero Algarín (Madre Belén), religious, d.
     11/12/1977
 
-Santa María de Guía de Gran Canaria, Gran Canaria, Province of Las
-Palmas, Canary Islands autonomous community
+Santa María de Guía de Gran Canaria, Gran Canaria, Province of Las Palmas, Canary Islands autonomous community
 
 - Templo Matriz de Santa María de Guía
 
@@ -8804,6 +8802,18 @@ Valladolid
   - Bl. Luis de la Piedad, O. de M., friar, 5/16
 
   - St. Michael de Sanctis the Ecstatic, priest, 4/10
+
+Valle de Cuelgamuros, San Lorenzo de El Escorial municipality, Comunidad de Madrid (40°38′29″N 4°09′25″O)
+
+- Abadía de la Santa Cruz del Valle de los Caídos/Basilica of Santa Cruz del Valle de los Caídos
+
+  - Bl. Cástor Zarco García, subdeacon/martyr, 11/6
+
+  - Bl. Jesús Sánchez Fernández-Yáñez, seminarian/martyr, 11/6 (Crypts of the chapel of the Blessed Sacrament)
+
+  - Bl. Julio Pardo Pernía, priest/martyr, 11/6
+
+  - Bl. Pablo Chomón Pardo, seminarian/martyr, 11/6
 
 Vallejuelo, Valle de Mena municipality, Burgos Province, Castilla y León autonomous community
 
