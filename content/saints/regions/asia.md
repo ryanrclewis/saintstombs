@@ -84,6 +84,14 @@ Nakhchivan/Naxçıvan/Նախիջևան, Nakhchivan Autonomous Republic
 
   - Noah the Old Testament Patriarch, 11/18
 
+# Bahrain
+
+Awali
+
+- Cathedral of Our Lady of Arabia (7HRG3GHW+H6 / 3GHW+CJ)
+
+  - St. Areta/Arethas of Najran, prince/martyr, 10/24
+
 # Bangladesh
 
 Chittagong (formerly known as Diang)
@@ -119,11 +127,15 @@ Kdol Leu/ក្តុល លូវ, Kampong Siem District/កំពង់សៀ�
 
   - Servant of God Pierre Rapin, MEP, priest, d. 2/24/1972 (in the funerary chapel)
 
-Tangkok village/ភូមិតាំងកុក, Barai district, Kampong Thom Province, Central Cambodia
+ស្រុកតាំងគោក/Taing Kok/Tang Kôk/Taing Kouk/Taing Kork, Barai district, Kampong Thom Province, Central Cambodia
 
 - ព្រះវិហារកាតូលិក Tangkok និងទីសក្ការៈបូជារបស់ទុក្ករបុគ្គល/Tangkok Catholic Church and Shrine of Martyrs (743C+RWC, ឃុំ សូយោង/Khum Sou Young)
 
-  - No relics; just a shrine
+  - Martyrdom site of Bishop Joseph Chhmar Salas
+
+  - Bishop Salas’ bed
+
+  - Bishop Salas’ pectoral cross
 
 - ???
 
@@ -133,11 +145,11 @@ Tangkok village/ភូមិតាំងកុក, Barai district, Kampong Thom 
   - Servant of God យ៉ូសែប ឆ្មារ សាឡាស/Joseph Chhmar Salas, bishop, d. 9/15/1977 in Anlong Veng, Oddar Meanchey or at Chamcar Andong
   - Servant of God យ៉ូសែប ឆ្មារ សាឡឹម/Joseph Chhmar Salem, priest, d. 1977 in Phnom Penh
   - Servant of God ម៉ាសែល ទ្រឿង សាង សំរើន/Marcel Truong Sang Samronh, priest, d. 1977 in Chamkar Andong, Chamkar Leu, Kampong Cham
-  - Servant of God ដាមីយ៉ាំង/Damien Dang Ngoc An, priest, FSF, d. 1977 in Sam Rieng, Taing Kork, Kampong Thom
+  - Servant of God ដាមីយ៉ាំង/Damien Dang Ngoc An, priest, FSF, d. 1977 in Sam Rieng, ស្រុកតាំងគោក/Taing Kok/Tang Kôk/Taing Kouk/Taing Kork, Kampong Thom
   - ervant of God លីឌី នូ សាវ៉ាន់/Lydie Nou Savann, SPP, religious, d. 1977
   - Servant of God សិលា ឈុំ សំចៃ/Pierre Chhum Somchay, layman, d. 1977 in Phnom Penh
   - Servant of God សិលា រស់ អេន/Joseph Ros En, layman, d. 1977 in Kampong Kor, Kampong Svay, Kampong Thom
-  - ervant of God យ៉ូសែប ថុង/Joseph Thong, layman/married catechist, d. 1978 in Sam Rieng, Taing Kork, Kampong Thom
+  - Servant of God យ៉ូសែប ថុង/Joseph Thong, layman/married catechist, d. 1978 in Sam Rieng, ស្រុកតាំងគោក/Taing Kok/Tang Kôk/Taing Kouk/Taing Kork, Kampong Thom
 
 # China
 
@@ -2646,9 +2658,7 @@ Mosque at the summit
 
 Astana
 
-Мәңгілік көмекші анамыздың шіркеуі, қудаланған христиандарға арналған
-ғибадатхана/Church of Our Mother of Perpetual Help, Shrine for
-Persecuted Christians
+- Мәңгілік көмекші анамыздың шіркеуі, қудаланған христиандарға арналған ғибадатхана/Church of Our Mother of Perpetual Help, Shrine for Persecuted Christians
 
 Karaganda
 
@@ -2656,21 +2666,19 @@ Karaganda
 
   - Bl. ВЛАДИСЛАВ БУКОВИНСКИЙ/Władysław Bukowiński, priest, 6/20 & 12/3
 
+- Малая базилика Святого Иосифа/Minor Basilica of St Joseph (Ынтымак 22/Yntymak Street, 22)
+
+  - Servant of God Гертруда Вильгельмовна Детцель/Gertrude Detzel, TOSF, laywoman, d. 8/16/1971
+
 - ???
 
-  - Servant of God ГЕРТРУДА ВИЛЬГЕЛЬМОВНА ДЕТЦЕЛЬ/Gertrude Detzel, TOSF,
-    laywoman, d. 8/16/1971
-
-  - Bl. Nykyta Budka, bishop/martyr, 9/28 or 10/1
-
-  - Bl. Oleksa Zarytsky, priest/martyr, 10/30
+  - Bl. Nykyta Budka, bishop/martyr, 9/28 or 10/1 (possibly at the cemetery of the Karazhar section of Karlag, although this area may have been plowed up to become a pig farm)
 
 Novo-Shulba, Semipalatinsk province
 
 - ???
 
-  - Servant of God Sr. Rosa of the Heart of Mary Jentkiewicz, OPL,
-    virgin/martyr
+  - Servant of God Құдайдың құлы Мәриям Жүрегінің Розасы Янкевич/Rosa of the Heart of Mary (née Galina) Jętkiewicz/Jentkiewicz, OPL, virgin/martyr, d. 1/10/1944
 
 # Korea
 
@@ -3507,12 +3515,6 @@ Manila
 
   - St. Caesarius of Africa, deacon/martyr, 11/1 (relic)
 
-- St. Dominic Church
-
-  - St. Francisco Díaz del Rincón, OP, priest/martyr, 10/28
-
-  - St. Joaquín Royo Pérez, OP, priest/martyr, 10/28
-
 - ???
 
   - Ven. Madre Consuelo (née Joaquina Maria Mercedes) Barcelo Pages,
@@ -3576,8 +3578,15 @@ Quezon City
 
 - Ateneo de Manila University, Church of the Gesù
 
-  - Bl. Iustus Takayama Ukon/Justo Takayama/Hikogoro
-    Shigetomo/ジュスト高山右近, samurai, 2/3
+  - Bl. Iustus Takayama Ukon/Justo Takayama/Hikogoro Shigetomo/ジュスト高山右近, samurai, 2/3
+
+- Santo Domingo/National Shrine of Our Lady of the Holy Rosary of La Naval de Manila (537 Quezon Avenue, Santa Mesa Heights)
+
+  - Our Lady of La Naval
+
+  - St. Francisco Díaz del Rincón, OP, priest/martyr, 10/28
+
+  - St. Joaquín Royo Pérez, OP, priest/martyr, 10/28
 
 - St. Mary's College of Quezon City (Mother Ignacia Avenue)
 
@@ -3657,11 +3666,9 @@ Najran/نجران, Najran region
 
 - ???
 
-  - St. Areta of Najran, prince/martyr, 10/24
+  - St. Ruma of Najran, princess/martyr, 10/24 (buried underneath the Al-Okhdood site in Najran)
 
-  - St. Ruma of Najran, princess/martyr, 10/24
-
-  - 342 priests, religious, and lay people
+  - 342 priests, religious, and lay people (buried underneath the Al-Okhdood site in Najran)
 
 # Singapore
 
@@ -3759,8 +3766,6 @@ Apamea, NW of Hama
 - ???
   - St. Antoninus, 9/2
   - St. Julian of Apamea, 12/9
-
-Cyrus
 
 Damascus
 
@@ -3920,6 +3925,14 @@ Tha Kham sub-district, Sam Phran district, Nakhon Pathom province
 - Shrine Of Blessed Nicholas Bunkerd
 
   - Bl. Nicholas Bunkerd Kitbamrun, martyr, 1/12 (his ashes and effigy are here)
+
+# United Arab Emirates (UAE)
+
+Abu Dhabi
+
+- St. Joseph Cathedral (19 Al Soula’i St, Al Mushrif) 
+
+  - St. Areta/Arethas of Najran, prince/martyr, 10/24
 
 # Uzbekistan
 
@@ -4398,8 +4411,7 @@ Tonkin
 
   - Bl. Vicente da Cunha, SJ, missionary/martyr, 1/12
 
-Tử Nê parish/xứ Tử Nê, Tân Lang
-commune, Lương Tài district, Province of Bắc Ninh
+Tử Nê parish/xứ Tử Nê, Tân Lang commune, Lương Tài district, Province of Bắc Ninh
 
 - họ Hương La/Hương La family church
 
@@ -4409,44 +4421,32 @@ commune, Lương Tài district, Province of Bắc Ninh
 
   - St. Stêphanô Nguyen Van Vinh, farmer/martyr, 12/19
 
-Vĩnh Trị, Nam Trực district, Nam
-Định Province
+Vĩnh Trị, Nam Trực district, Nam Định Province
 
-- Nhà Thờ Kẻ Vĩnh/Church of Kẻ
-  Vĩnh (Nhà thờ Vĩnh Trị là nhà
-  thờ của giáo xứ Vĩnh
-  Trị (Kẻ Vĩnh))
+- Nhà Thờ Kẻ Vĩnh/Church of Kẻ Vĩnh (Nhà thờ Vĩnh Trị là nhà thờ của giáo xứ Vĩnh Trị [Kẻ Vĩnh])
 
   - St. Antôn Nguyen Dích, farmer layman/martyr, 8/12 & 11/24
 
-  - St. Michał Nguyễn Huy Mỹ, layman/martyr,
-    8/12 & 11/24
+  - St. Michał Nguyễn Huy Mỹ, layman/martyr, 8/12 & 11/24
 
 Vũ Điện, Lý Nhân District, Province of Hà Nam
 
-Nhà thờ họ Vũ Điện/Vũ
-Điện church
+- Nhà thờ họ Vũ Điện/Vũ Điện church
 
   - St. Martinô Ta Ðuc Thinh, priest/martyr, 11/8 & 11/24
 
-Xuân Ngọc (Trung Linh village), Xuan Truong District, Nam
-Dinh Province
+Xuân Ngọc (Trung Linh village), Xuan Truong District, Nam Dinh Province
 
 - ???
 
-  - St. Domingo Henares de Zafra Cubero, OP, bishop, 6/25 (possibly in
-    Nhà thờ chính tòa Bùi Chu/Bùi Chu Cathedral)
+  - St. Domingo Henares de Zafra Cubero, OP, bishop, 6/25 (possibly in Nhà thờ chính tòa Bùi Chu/Bùi Chu Cathedral)
 
-  - St. Dominic Ninh/Đaminh Trần Duy Ninh, farmer/martyr,
-    6/2 (probably at Giáo Xứ Trung Linh, i.e., the parish
-    church)
+  - St. Dominic Ninh/Đaminh Trần Duy Ninh, farmer/martyr, 6/2 (probably at Giáo Xứ Trung Linh, i.e., the parish church)
 
   - St. Phanxicô Ðo Van Chieu, catechist/martyr, 6/25 (some sources say
     here, others say Trung Lễ parish)
 
-Vĩnh Hội parish, Ngan Sau district (This is from a news
-report. There is no Ngan Sau district; there is a Ngan Sau river
-basin)(maybe Vĩnh Hội, Cát Hải, Phù Cát
+Vĩnh Hội parish, Ngan Sau district (This is from a news report. There is no Ngan Sau district; there is a Ngan Sau river basin)(maybe Vĩnh Hội, Cát Hải, Phù Cát
 District, Bình Định)
 
 - ???
@@ -4455,8 +4455,7 @@ District, Bình Định)
 
 Vĩnh Trị, Vĩnh Hưng district, Province of Long An
 
-College Seminary of the Foreign Missions/ Chủng
-viện Vĩnh Trị
+- College Seminary of the Foreign Missions/Chủng viện Vĩnh Trị
 
   - St. Jean-Louis Bonnard Hương, MEP, priest/martyr, 5/1
 
