@@ -38,19 +38,15 @@ Braunau am Inn, Braunau am Inn Bezirk, Upper Austria
 
 Bregenz, Vorarlberg state
 
-- Hohen Bregenz Castle, Gebhardsberg, Wallfahrtskirche St. Gebhard und St.
-Georg (pilgrimage church of Ss. Gebhard and George)
+- Hohen Bregenz Castle, Gebhardsberg, Wallfahrtskirche St. Gebhard und St. Georg (pilgrimage church of Ss. Gebhard and George)
 
   - St. Gebhard of Constance, bishop, 8/27 (arm only)
 
-- Territorialabtei Wettingen-Mehrerau/Abadía territorial de
-Wettingen-Mehrerau
+- Territorialabtei Wettingen-Mehrerau/Territorial Abbey Wettingen-Mehrerau (Mehrerauerstraße 66)
 
-  - Bl. Aberilla, nun, 1/30 (grave likely lost when the state illicitly tore
-    down the abbey church)
+  - Bl. Aberilla, nun, 1/30 (grave likely lost when the state illicitly tore down the abbey church)
 
-Dolina, municipality of Grafenstein, Klagenfurt-Land (KL),
-Kärnten/Carinthia state
+Dolina, municipality of Grafenstein, Klagenfurt-Land (KL), Kärnten/Carinthia state
 
 - Maria im Walde Chapel (Shrine of Holy Mary in the Forest), Haibach 80,
   4785 Freinberg
