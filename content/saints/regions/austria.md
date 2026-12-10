@@ -46,6 +46,12 @@ Bregenz, Vorarlberg state
 
   - Bl. Aberilla, nun, 1/30 (grave likely lost when the state illicitly tore down the abbey church)
 
+Breitenfurt bei Wien, Mödling district, Niederösterreich
+
+- Gruftkapell Lechner, Schwesternfriedhof of Kloster St. Josef (Hauptstraße 58)
+
+  - Servant of God Franziska Lechner, FDC, foundress, d. 4/14/1894 
+
 Dolina, municipality of Grafenstein, Klagenfurt-Land (KL), Kärnten/Carinthia state
 
 - Maria im Walde Chapel (Shrine of Holy Mary in the Forest), Haibach 80,
@@ -357,7 +363,7 @@ Vienna/Wien
 
   - Emperor Frederick III (not a saint)
 
-  - Maria Pötsch icon
+  - Maria Pötsch icon/The weeping icon of Máriapócs, 12/8
 
   - Chapel of St. Valentine (hundreds of relics)
 
