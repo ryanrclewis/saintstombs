@@ -15,20 +15,27 @@ Ravin de Sainte-Dévote ward
 Abbeville, Somme department, Hauts-de-France region
 
 - Église Collégiale Saint-Vulfran (St. Vulfran Collegiate Church)
+
   - St. Wulfran (aka, Vulfran, Wulfram), archbishop, 3/20 (relic only)
 
 Abondance, Évian-les-Bains canton, Thonon-les-Bains arrondissement, Haute-Savoie, Auvergne-Rhône-Alpes region
 
 - Abbaye d'Abondance
+
   - Bl. Ponce de Faucigny/Pontius of Faucigny, OSA, abbot/hermit, 11/26
 
 Agen, Lot-et-Garonne department, Aquitaine region
 
 - Cathédrale Saint-Caprais d'Agen/Cathedral
+
   - St. Alberte/Alberta, martyr, 3/11 (half of her relics)
+
   - St. Caprais/Caprasius of Agen, martyr, 10/20
+
   - Bl. Marie de la Conception (nee Adèle) de Batz de Trenquelléon, foundress, 1/10
+
 - ???
+
   - St. Vincent of Agen, deacon/martyr, 6/9
 
 Aiguilhe, Haute-Loire department, Auvergne-Rhône-Alpes region
@@ -38,104 +45,151 @@ Aiguilhe, Haute-Loire department, Auvergne-Rhône-Alpes region
 Ahun, Guéret arrondissement, Creuse department, Nouvelle-Aquitaine region
 
 - Église de Saint-Silvain d'Ahun
+
   - St. Silvain d'Ahun, martyr, 10/16 (tomb; may be empty)
 
 Aincourt, Pontoise arrondissement, Val-d'Oise department, Île-de-France region
 
 - ???
+
   - St. Rainofle, laywoman, 7/24
 
 Aix-en-Provence, Bouches-du-Rhône department, Provence-Alpes-Côte d'Azur region, France
 
 - Sainte Marie Madeleine/St. Mary Magdalene
+
   - St. Andrew Abellon, OP, artist/priest, 5/15
+
 - ???
+
   - Bl. Augustin-Joseph (Elia) Desgardin, monk, martyr, 7/6
+
   - St. Basil of Aix, bishop, 1/1
+
   - Servant of God Maurice Blondel, philosopher, d. June 4, 1949
+
   - St. Maximinus of Aix, bishop, 6/8
 
 Aix-les-Bains, Chambéry arrondissement, Savoie department, Auvergne-Rhône-Alpes
 
 - ???
+
   - St. Claire, abbot, 1/1 (buried at "the church" in this town of 30,000+ people, but which one?)
 
 Aix-Villemaur-Pâlis/Villemaur-sur-Vanne, Troyes department, Aube department, Grand Est region
 
 - Collégiale de Villemaur-sur-Vanne (contact Madame Broquet at +33 (0)3 25 40 83 55 for a visit to see its impressive rood screen)
+
 - ???
+
   - St. Flavy/Flavitus, priest/hermit, 12/18 (buried at the Benedictine monastery here, which likely no longer exists)
 
 Albi, Tarn département, Occitanie region
 
 - Sainte-Cécile Cathedral
+
   - St. Amaranth, bishop, 11/7
+
   - St. Carissima
+
   - St. Longinus
+
   - St. Vindemiale
+
 - Sanctuaire Notre-Dame de La Drèche
+
   - Servant of God Pierre-Louis-Marie Galibert, TOR, bishop, d. 12/24/1965
+
 - Église Saint-Salvi
+
   - St. Salvius of Albi, bishop, 9/10 (tomb lost in an 18th century renovation)
+
 - ???
+
   - St. Eugene of Carthage, bishop, 7/13
 
 Alençon, Orne département, Normandy region
 
 - Monastère des Clarisses
+
   - Bl. Margaret of Lorraine/Marguerite de Lorraine-Vaudemont, mother/religious, 11/2 (her last surviving relics)
+
   - Bl. Marie Clement d'Alençon, religious, 3/30
 
 Aleth
 
 - ???
+
   - St. Aaron, religious/bishop, 6/22
+
   - St. Enogatus, bishop, 1/13
 
 Alise-Sainte-Reine, Montbard arrondissement, Côte-d'Or department, Bourgogne-Franche-Comté region
 
 - ???
+
   - St. Regina/Reine, martyr (some of her relics), 9/7 (possibly at the Church of Saint-Léger; the town is said to possess a silver reliquary bust of her)
 
 Almenêches, Orne department, Normandy region
 
 - ??? (at La chapelle Saint-Opportune)
+
   - St. Opportune de Montreuil, OSB, abbess, 4/22 (left arm and part of her skull)
 
 Altorf, Alsace
 
 - St. Cyriacus Abbey
+
   - St. Cyriacus (aka, Cyriac, Cyriaci, Cyriacus of the Baths), martyr, 8/8
 
 Amboise, Loches arrondissement, Indre-et-Loire department, Centre-Val de Loire
 
 - ???
+
   - St. Florentin d'Amboise, confessor, 12/1 (possibly at Église Saint-Florentin d'Amboise, but if so, they don't celebrate having his relics here; likely lost?)
 
 Amiens
 
 - Cathedral
+
   - St. Antoine Daveluy, missionary bishop/martyr, 3/30 (relics)
+
   - St. Arnoul de la Pierre, bishop, 7/18
+
   - Ss. Fuscian, Victoricus, and Gentian, martyrs, 12/11
+
   - St. Firmin d'Amiens, bishop/martyr, 9/25
+
   - St. Firmin/Firminus II the Younger, bishop, 9/1
+
   - St. John the Baptist, prophet/martyr (skull only)
+
   - St. Ulphe/Ulphia of Amiens, religious, 1/31
+
 - Church of Saint-Leu
+
   - St. Blandina the Slave (aka, of Lyons), martyr, 6/2
+
 - ???
+
   - Ss. Ach and Acheul, martyrs, 5/1
+
   - St. Ardo Smaragdus/Ardon d'Aniane, abbot, 3/7 (he was abbot of the abbey; his grave is in an unknown location)
+
   - St. Domice/Domitius of Amiens, deacon/hermit, 10/23
+
   - St. Firminus I of Amiens, bishop/martyr, 9/25 (his relics were found)
+
   - St. John the Baptist, 6/24 & 8/29
+
   - Bl. Marie de Bourbon, PC, religious, 9/7
+
   - St. Sauve d'Amiens, bishop, 10/28
 
 Andlau, Obernai canton, Sélestat-Erstein arrondissement, Bas-Rhin department, Grand Est region (40 km/24 miles from Strasbourg)
 
 - Abbaye d'Andlau/Andlau Abbey
+
   - St. Richardis of Swabia, queen/nun, 9/18
 
 Angers
@@ -598,30 +652,43 @@ Barjols, Var department, Provence-Alpes-Côte d'Azur region
 Bayeux, Bayeux arrondissement, Calvados department, Normandy region
 
 - Basilique Cathédrale Notre-Dame de Bayeux
+
   - Bl. Ida of Boulogne (aka, of Lorraine), wife and mother, 4/13
+
   - St. Regnobert de Bayeux, bishop, 5/16 & 10/24
+
 - Saint-Exupère
+
   - St. Frambold de Bayeux, bishop, 3/5
+
   - St.. Gerbold of Bayeux, OSB, bishop, 12/5
+
 - Hôtel-Dieu de Bayeux (no. 13 bis de la rue de Nesmond)
+
   - St. Basilla/Basilissa of Rome, martyr, 5/20
+
 - ???
+
   - St. Gérétran/Geretrannus of Bayeux, bishop, 12/7
+
   - St. Loup/Lupus of Bayeux, bishop, 10/25
 
 Beaucroissant
 
 - Grande Chartreuse a Parmenie (although some sources say the parish church in Rencurel, 45 mins. south of here)
+
   - Bl. Béatrice d'Ornacieux, religious, 11/25
 
 Beaulieu-en-Argonne, Dieue-sur-Meuse canton, Bar-le-Duc arrondissement, Meuse department, Grand Est region
 
 - Abbaye Saint-Sauveur et Saint-Maurice (in ruins)
-  - St. Rodingus (Radingus, Ronin, Rouin), abbot, 9/17
+
+  - St. Rodingus (aka, Radingus, Ronin, Rouin), abbot, 9/17
 
 Beauliue
 
 - ???
+
   - St. Flora, 10/5
 
 Beaume
@@ -742,93 +809,135 @@ Blangy-sur-Ternoise, Pas-de-Calais department, Hauts-de-France region
 
 Blendecques, Longuenesse canton, Saint-Omer arrondissement, Pas-de-Calais department, Hauts-de-France
 
-- L'abbaye Sainte-Colombe/St. Colombe (mostly in ruins)
+- L’abbaye Sainte-Colombe/St. Colombe (mostly in ruins)
+
   - St. Didier (aka, Desiderius) of Thérouanne, bishop, 1/20
 
 Bleze, Côte-d'Or
 
 - ???
+
   - Ageranus
+
   - St. Ansuinus, martyr, 5/17
+
   - St. Berard, martyr, 5/17
 
 Blois
 
 - Cathédrale Saint-Louis de Blois
+
   - St. Solemnis/Solène/Solein/Solen/Solenne of Chartres, bishop, 9/25
+
 - Church of Saint Laumer
+
   - St. Laumer/Lomer (Laudomarus), abbot
+
 - L'église Saint-Nicolas du Foix de Blois (or former church of the Saint-Laumer, abbey of Blois)
+
   - St. Lubin/Leobinus de Chartres, bishop, 3/14 (skull only)
 
 Bonnevaux
 
 - ???
+
   - Bl. Amadeus of Clermont, duke/monk, 1/14
+
   - Bl. Hugh of Bonnevaux, 4/1 ("His relics were lost when the abbey was sacked during the French Wars of Religion in 1576.")
 
 Bonsecours, Darnétal canton, Rouen arrondissement, Seine-Maritime department, Normandy region
 
 - Basilica of Notre-Dame de Bonsecours
+
   - Servant of God Jacques Hamel, priest/martyr, d. 7/26/2016
 
 Boran-sur-Oise, Chantilly canton, Senlis arrondissement, Oise department, Hauts-de-France
 
 - Cimetière de Boran-sur-Oise
+
   - Ven. Jacques Sevin, SJ, priest, d. 7/19/1951
 
 Bordeaux
 
 - Église Sainte-Croix
   - St. Mummolus/Mommolin of Fleury, OSB, abbot, 8/8 (relics are in a chapel)
+
 - Basilique Saint-Seurin de Bordeaux/Basilica of St. Severinus of Bordeaux
   - St. Fort, bishop, 5/16
   - St. Seurin/Severinus of Bordeaux, bishop, 10/21
+
 - Monastère des Carmélites/Carmelite monastery
   - St. Simon Stock, 5/16
+
 - Chapelle de l'Ecole Notre-Dame (rue du Palais Gallien)
   - St. Jeanne de Lestonnac, ODN, foundress, 2/2 or 5/15
+
 - Carthusian cemetery
   - Bl. Guillaume Joseph Chaminade, priest/founder, 1/22
+
 - ???
+
   - St. Amandus of Bordeaux, 6/18
-  - St. Delphin/Delphinus of Bordeaux, bishop, 12/24
+
+   - St. Delphin/Delphinus of Bordeaux, bishop, 12/24
 
 Boucieu-le-Roi, Tournon-sur-Rhône arrondissement, Ardèche department, Tournon-sur-Rhône
 
 - Saint Basile Entre Doux et Dunière/Parish church
+
   - Bl. Pierre Vigne, priest/founder, 7/8
+
 - Le musée Pierre-Vigne
 
 Bouillac, Verdun-sur-Garonne canton, Montauban arrondissement, Tarn-et-Garonne department, Occitanie region
 
 - Abbaye de Notre-Dame de Grandselve/Abbey (sold by Revolutionaries to private owners, who sold the buildings as construction materials)
+
   - Bl. Folquet de Marselha/Fulk of Toulouse, OP, the Minstrel Bishop/cofounder of the Dominicans, 12/25
 
 Boulaur, Auch arrondissement, Gers department, Occitanie region
 
-- L'abbaye Sainte-Marie de Boulaur
+- L’abbaye Sainte-Marie de Boulaur
+
   - Servant of God Claire de Castelbajac, laywoman, d. 1/22/1975
 
 Boulogne-sur-Mer, Pas-de-Calais department, Hauts-de-France region
 
 - Basilique Notre-Dame de l'Immaculée Conception/Basilica of Our Lady of the Immaculate Conception
+
   - St. Peter of Canterbury, abbot, 1/6 (buried within the "precincts of the cathedral")
-- Basilique de l'Immaculée Conception de Boulogne-sur-Mer/Shrine of Notre-Dame-de-Boulogne<sup>[\[1\]](#footnote-1)</sup>
+
+- Basilique de l’Immaculée Conception de Boulogne-sur-Mer/Shrine of Notre-Dame-de-Boulogne<sup>[\[1\]](#footnote-1)</sup>
+
   - Revered and miraculous statue of Our Lady of Boulogne, 7/10
 
 Bourbriac, Callac canton, Guingamp arrondissement, Côtes-d'Armor department, Bretagne region
 
 - Église Saint-Briac
+
   - St. Briac/Briarch of Bourbriac, abbot, 12/17
+
+Bourg-en-Bresse, Ain department, Auvergne-Rhône-Alpes region
+
+- Cocathédrale Notre-Dame-de-l’Annonciation de Bourg-en-Bresse
+
+  - Miraculous image of Virgin and Child
+  
+  - Vierge noire/Black Madonna
+
+- Cimetière de Bourg-en-Bresse/Cimetière de Challes (Avenue de l’Égalité, Challes district)
+
+  - Servant of God Marie du Sacré-Cœur (nee Marie-Constance) Bernaud, HPCJ, foundress, d. 8/2/1903
+
+- ???
+
+  - Servant of God Thérèse-Dominique du Cœur de Marie (nee Marie-Thérèse) Farré, OP, foundress, d. 1/21/1894
 
 Bourg-lès-Valence, Valence arrondissement, Drôme department, Auvergne-Rhône-Alpes region
 
 - Cimetière du Pavillon/Cemetery (27 Chemin du Pavillon)
 
   - Servant of God Guy Pierre de Fontgalland, child, d. 1/24/1925
-
-Bourg-lès-Valence, Valence arrondissement, Drôme department, Auvergne-Rhône-Alpes
 
 - Vieux Cimetière de Bourg-lès-Valence/Old Cemetery of Bourg-lès-Valence (17 Chemin du Gaz)
 
@@ -837,15 +946,12 @@ Bourg-lès-Valence, Valence arrondissement, Drôme department, Auvergne-Rhône-A
 Bourg-Saint-Andéol (Bergoïata), Ardèche department, Rhône Valley southern France
 
 - Chapelle Saint-Polycarpe/Chapel of St. Polycarp
+
   - St. Andéol du Vivarais/of Smyrna, bishop/martyr, 5/1
+
 - Maison mère des Sœurs de la Présentation de Marie
+
   - St. Anne-Marie Rivier, religious/foundress, 2/3 (chapelle/chapel)
-
-Bourg-en-Bresse, Ain department, Auvergne-Rhône-Alpes region
-
-- Cimetière de Bourg-en-Bresse/Cimetière de Challes (Avenue de l’Égalité, Challes district)
-
-  - Servant of God Marie du Sacré-Cœur (nee Marie-Constance) Bernaud, HPCJ, foundress, d. 8/2/1903
 
 Bourges, Cher department, Province of Berry
 
@@ -3327,39 +3433,75 @@ Paris
   - Servant of God Madeleine (née Boudou) Follereau, philanthropist, d. 3/3/1991
   - Servant of God Raoul Follereau, author, d. 12/6/1977
 - Cimetière de Gentilly/Gentilly Cemetery (5 Rue de Ste Hélène)
+
   - Servant of God Paulin Enfert, layman, d. 9/1/1922
+
 - Cimetière du Montparnasse (3 boulevard Edgar-Quinet, 14th arrondissement)
+
   - Servant of God Henri Chaumont, priest/founder, d. 5/15/1896
+
   - Bl. Marie de la Providence/Eugénie Smet, foundress of Helpers of the Holy Souls, 2/7
+
   - Bl. Rosalie Rendu, religious, 2/7
-- Cimetière du Père-Lachaise
-  - St. Anne Marie Javouhey, SJC, foundress7/15
+
+- Cimetière du Père-Lachaise/Père Lachaise Cemetery
+
+  - St. Anne Marie Javouhey, SJC, foundress, 7/15
+
+  - Servant of God King Francesco II di Borbone, d. 12/27/1894
+
 - Cimetière de Picpus
+
   - St. Anne-Marie de Jésus Crucifié (néeAnne-Marie) Piedcourt), OCD, religious/martyr, 7/17 (martyrs of Compiègne)
+
   - St. Anne-Marie-Madeleine Thouret (aka, Bl. Charlotte of the Resurrection), martyr, OCD, religious/7/17
+
   - St. Anne Petras (Bl. Mary Henrietta of Providence), OCD, religious/martyr, 7/17
+
   - St. Catherine Soiron, OCD, religious/martyr, 7/17Suor Teresa Soiron, suora esterna (tourière), nata a Compiègne il 23 gennaio 1748.
+
   - St. Euphrasia Conception (Maria Claudia Cipriana Brard), Suor Enrichetta di Gesù (Maria Francesca de Croissy), nata a Parigi il 18 giugno 1745;OCD, religious/martyr, 7/17
+
   - St. Frézal (Jean-Pierre-Eugène) Tardieu, priest/martyr, 5/26
+
   - St. Henrietta of Jesus (Marie-Françoise de Croissy), OCD, religious/martyr, 7/17
+
   - Bl. Jean-Marie (Marcellin) Rouchouze, priest/martyr, 5/26
+
   - St. Marie-Geneviève Meunier (aka, Bl. Constance), OCD, religious/martyr, 7/17
+
   - St. Mary of the Holy Spirit (Angelica Roussel), OCD, religious/martyr, 7/17
-  - Suor S.St. Rose Chrétien de la Neuville (aka, Julia Louise of Jesus), OCD, religious/martyr, 7/17
-  - Bl. St. Francesco Saverio (Elisabetta Giulietta Vérolot), conversa, nata a Lignières (Aube) il 13 gennaio 1764; Francis Xavier (Elizabeth Vérolot Juliet), OCD, religious/martyr, 7/17Suor Caterina Soiron, suora esterna (tourière), nata a Compiègne il 2 febbraio 1742;
+
+  - St. Julia Louise de Jésus (née Rose Chrétien) de la Neuville, OCD, religious/martyr, 7/17
+
+  - St. Francis Xavier (Elizabeth Vérolot Juliet), OCD, religious/martyr, 7/17
+
   - Bl. Ladislas (Armand) Radigue, priest/martyr, 5/26
-  - St. Saint-Luigi (Maria Anna Francesca Brideau), sottoprìora, nata a Belfort il 7 dicembre 1751;Louis (Anna Maria Francesca Brideau), OCD, religious/martyr, 7/17
+
+  - St. Saint-Louis (née Maria Anna Francesca) Brideau, OCD, religious/martyr, 7/17
+
   - St. Sainte-Martha Marta (Maria Dufour), conversa, nata a Bannes (Sarthe) il 2 ottobre 1741;(Mary Dufour), OCD, religious/martyr, 7/17Suor S.
+
   - Bl. Polycarpe Tuffier, priest/martyr, 5/26
-  - St. Thérèse of the Heart of Mary (Marie Anna Hanisset), OCD, religious/martyr, 7/17Suor Teresa di S.
-  - St. Thérèse of St.Agostino (Maria Maddalena Claudina Lidoine), priora, nata a Parigi il 22 settembre 1752; Augustine (née Mary Magdalene Claudina Lidoine), prioress, OCD, religious/martyr, 7/17
-  - St. Thérèse of St. Ignazio (Maria Gabriella Trézel), nata a Compiègne il 4 aprile 1743;Ignatius (Maria Gabriella Trézel), OCD, religious/martyr, 7/17
+
+  - St. Thérèse of the Heart of Mary (née Marie Anna) Hanisset, OCD, religious/martyr, 7/17Suor Teresa di S.
+
+  - St. Thérèse of St. Augustin (née Maria Maddalena Claudina) Lidoine, prioress, OCD, religious/martyr, 7/17
+
+  - St. Thérèse of St. Ignatius (née Maria Gabriella) Trézel, OCD, religious/martyr, 7/17
+
   - St. Thérèse Soiron, OCD, religious/martyr, 7/17
+
 - Cimetière de Saint-Sulpice in the 15th arrondissement of Vaugirard/aka, Cimetière de Vaugirard
+
   - Servant of God Henri de Lubac, SJ, cardinal, d. 9/4/1991
+
   - Bl. Pierre-Louis de la Rochefoucauld-Bayers, bishop/martyr, 9/2
+
 - Benedictine cemetery of Notre-Dame-des-ChampsNotre-Dame-des-Champs (buried now; rediscovered in 2024)
+
   - Bl. Réginald de Orléans, OP, priest/preacher/professor, 2/1 (or he could be in the crypt of the church of Notre-Dame-des-Champs )
+
 - Seminary for Société des Missions Étrangères de Paris (Paris Foreign Missions Society) (128 rue du Bac)
   - St. François Jaccard, martyr of Vietnam, 9/21
   - St. François-Isidore Gagelin, MEP, missionary/martyr, 10/17
@@ -3372,20 +3514,34 @@ Paris
   - St. Pierre Rose Ursule Dumoulin Borie, MEP, priest/martyr, 11/24 (in the Martyrs Room)
   - St. Jean-Théophane Vénard, MEP, priest/martyr, 2/2 & 11/24
   - St. Tôma Trần Văn Thiện, seminarian/martyr, 9/21 & 11/24S
+
 - Institut Catholique, Église Saint-Joseph des Carmes
-  - Bl. Antoine-Frédéric Ozanam, layman, 9/8 (in the crypt)
+
+   - Bl. Antoine-Frédéric Ozanam, layman, 9/8 (in the crypt)
+
 - Maison-mère de la chapelle des religieuses de l'Assomption, 17 de la rue de l'Assomption (16e arrondissement de Paris)
-  - St. Marie-Eugénie de Jésus (nee Anne-Eugénie) Milleret de Brou, foundress, 3/10
+
+   - St. Marie-Eugénie de Jésus (nee Anne-Eugénie) Milleret de Brou, foundress, 3/10
+
 - Prison de La Force/La Force prison (demolished in 1845)
+
   - Bl. Jean-Baptiste Bottex, priest/martyr, 9/3 (common grave)
+
   - Bl. François-Hyacinthe lé Livec de Trésurin, SJ, priest/martyr, 9/2 (common grave)
+
   - Bl. Michel-François de la Gardette, SJ, priest/martyr, 9/2 (common grave)
+
 - Musée de Cluny/Cluny Museum (Place Paul-Painlevé)
+
   - St. Adelard of Corbie, OSB, priest, 1/2 (foot reliquary)
+
 - Louvre museum
+
   - The coffin of St. Drausin de Soissons, bishop, 3/7 (relics dispersed by the French Revolutionaries)
+
 - ???
-  - Agilbert, 10/11
+
+  - St. Agilbert, 10/11
   - St. Agilus/Ayeul, abbot, 8/30
   - Bl. Augustine Ambroise (Ambroise-Augustin) Chevreux, abbot, martyr, 9/2
   - Bl. Apollinaris of Posat, 9/2
@@ -3409,19 +3565,25 @@ Paris
 Paris, Auteuil quarter/arrondissement
 
 - Sainte-Thérèse-de-l'Enfant-Jésus sanctuary (40 Rue Jean de la Fontaine)
+
   - Bl. Daniel Brottier, CSSp, priest, 2/28
+
 - Maison-mère of the Religieuses de l’Assomption (17 Rue de l’Assomption)
+
   - Servant of God François Picard, AA, priest/cofounder, d. 4/16/1903
+
   - Servant of God Isabelle de Gethsémani (née Isabelle de Clermont-Tonnerre), OrA, cofoundress, d. 7/3/1921
 
 Parnoy-en-Bassigny, Langres arrondissement, Haute-Marne department, Grand Est department
 
 - L'Abbaye de Morimond (in ruins)
+
   - Bl. Lambert of Cîteaux, O.Cist., monk, 7/12 (grave likely lost)
 
 Parthenay, Deux-Sèvres department, Nouvelle-Aquitaine region
 
 - ???
+
   - St. Honoré/Honorius of Buzançais, cattle merchant/martyr, 1/9
 
 Pau, Pyrénées-Atlantiques, Nouvelle-Aquitaine
@@ -4822,34 +4984,64 @@ Toul, Meurthe-et-Moselle department, Grand Est region
 Toulon, Var department, Provence-Alpes-Côte d'Azur region
 
 - ???
+
+
   - Servant of God Anne-Gabrielle Caron, young cancer victim, 7/23/2010
+
   - St. Cyprian of Toulon, bishop of Toulon, 10/3
 
 Toulouse
 
 - Saint-Étienne Cathedral
+
   - Bl. Jeanne de Toulouse, O. Carm., religious/recluse/foundress of the Carmelite Third Order, 3/31
+
   - Bl. William of Toulouse/de Naurose, OSA, religious, 5/18 (grave likely lost)
+
 - Basilique Saint-Sernin/Dominican church of St. Sernin/Basilica of Saint Sernin
+
   - St. Aciscle/Acisclus of Córdoba, layman/martyr, 11/17 (reliquary bust and a reliquary chest)
+
   - St. Exuperius of Toulouse, bishop, 9/28 (relics)
+
   - St. George, martyr
+
   - St. Honoratus, archbishop, 5/5
+
   - St. Honoratus of Toulouse, 2nd bishop, 12/22
+
   - St. Louis of Toulouse, bishop, 8/19 (his crozier only)
+
   - St. Phoebadius/Febade of Agen, bishop, 4/25 (relics only)
+
   - St. Sernin/Saturnin of Toulouse, missionary/martyr, 11/28
+
   - St. Sylvius (Selve/Sylve) of Toulouse, bishop, 5/31
+
   - St. Victoire de Cordoue/Victoria of Cordoba, laywoman/martyr, 11/17 (reliquary bust and reliquary chest)
+
   - Holy Thorn
+
 - Couvent des Carmes (33 Avenue Jean Rieux)
+
   - Ven. Marie-Antoine de Lavaur (née François Léon) Clergue, OFM Cap., priest, d. 2/8/1907
+
 - Couvent des Jacobins/Church of the Jacobins (deconsecrated; now a museum)
+
   - St. Thomas Aquinas, doctor of the Church, 1/28
+
+- Couvent des Sœurs dominicaines de l’Immaculée Conception/Communauté Santo Domingo/Convent of the Dominican Sisters of the Immaculate Conception (15 Rue des Martyrs de la Libération)
+
+  - Servant of God Hedwige (née Françoise-Geneviève) Portalet, OP, foundress, d. 11/16/1894
+
 - Musée Paul Dupuy (yes, a museum)
+
   - St. Exuperius of Toulouse, bishop, 9/28
+
 - Toulouse Archeology Museum/Musée Saint-Raymond in the chapelle Saint-Raymond
+
   - St. Raymond of Toulouse, philanthropist, 7/3
+
 - ???
   - St. Alberta, martyr (possibly apocryphal)
   - Bl. Antoine de Tremoulières, O. de M., Master General, 6/30
