@@ -252,48 +252,9 @@ Caerwent
 
 Canterbury
 
-- ???
-
-  - St. Æthelnoth/Egelnoth the Good of Canterbury, archbishop, 10/30
-
-  - St. Alfric of Canterbury, archbishop, 11/16
-
-  - St. Athelm of Canterbury, archbishop, 1/8
-
-  - St. Brithwald/Beorhtweald/Berctuald/Beretuald/Berhtwald/Berthwald/
-    Bertwald/Brithwald, 1/9
-
-- Possibly at St. Augustine's Abbey
-
-  - St. Deusdedit (aka, Freithona), archbishop, 1/14
-
-- St. Dunstan of Canterbury, bishop, 5/19 (tomb supposedly destroyed by
-  Protestants during the Reformation)
-
-  - St. Eadsige/Eadsin of Canterbury, archbishop, 10/28
-
-  - St. Ethelbert (aka, Ædilberct; Æthelberht; Aedilberct; Aethelberht;
-    Aibert; Albert; Edilbertus), king, convert, 2/25
-
-  - St. Jambert of Canterbury, archbishop, 8/12
-
-  - St. John Stone, OSA, theologian/friar, 12/23, 10/25, and 5/23
-
-  - St. Lawrence of Canterbury, 2/2
-
-  - St. Nothelm of Canterbury, archbishop, 10/17
-
-  - St. Odo (aka, Oda) the Good of Canterbury, bishop, 7/4
-
-  - St. Plegmund, archbishop, 8/2
-
-  - St. Tatwine of Canterbury, archbishop, 7/30
-
-  - St. Theodore of Canterbury, archbishop, 9/19
-
 - Cathedral
 
-- St. Anselm of Aosta/Canterbury, archbishop/Doctor of the Church, 4/21
+  - St. Anselm of Aosta/Canterbury, archbishop/Doctor of the Church, 4/21
 
   - St. Alphege, bishop
 
@@ -323,8 +284,7 @@ Canterbury
 
   - St. Justus of Canterbury, bishop, 11/10
 
-  - St. Lawrence of Canterbury, archbishop, 2/2 (a gravestone marks the site
-    of his burial in the abbey))
+  - St. Lawrence of Canterbury, archbishop, 2/2 (a gravestone marks the site of his burial in the abbey)
 
   - St. Luidhard, chaplain, 2/24
 
@@ -348,13 +308,51 @@ Canterbury
 
   - St. Cuthbert of Canterbury, archbishop, 10/26
 
+- St. Martin of Canterbury
+
+  - Oldest church in continuous use in the English speaking world.
+
 - ???
 
+  - St. Æthelnoth/Egelnoth the Good of Canterbury, archbishop, 10/30
+
+  - St. Alfric of Canterbury, archbishop, 11/16
+
+  - St. Athelm of Canterbury, archbishop, 1/8
+
+  - St. Brithwald/Beorhtweald/Berctuald/Beretuald/Berhtwald/Berthwald/Bertwald/Brithwald, 1/9
+
+    - Possibly at St. Augustine's Abbey
+
   - Bl. Christopher Buxton, priest/martyr, 10/1 & 10/29
+
+  - St. Deusdedit (aka, Freithona), archbishop, 1/14
+
+  - St. Dunstan of Canterbury, bishop, 5/19 (tomb supposedly destroyed by Protestants during the Reformation)
+
+  - St. Eadsige/Eadsin of Canterbury, archbishop, 10/28
+
+  - St. Ethelbert (aka, Ædilberct; Æthelberht; Aedilberct; Aethelberht; Aibert; Albert; Edilbertus), king, convert, 2/25
+
+  - St. Jambert of Canterbury, archbishop, 8/12
+
+  - St. John Stone, OSA, theologian/friar, 12/23, 10/25, and 5/23
+
+  - St. Lawrence of Canterbury, 2/2
+
+  - St. Nothelm of Canterbury, archbishop, 10/17
+
+  - St. Odo (aka, Oda) the Good of Canterbury, bishop, 7/4
+
+  - St. Plegmund, archbishop, 8/2
 
   - Bl. Robert Widmerpool, layman/martyr, 10/1 & 12/1
 
   - Bl. Robert Wilcox, priest/martyr, 10/1 & 10/29
+
+  - St. Tatwine of Canterbury, archbishop, 7/30
+
+  - St. Theodore of Canterbury, archbishop, 9/19
 
 Carlisle, Cumbria County
 
