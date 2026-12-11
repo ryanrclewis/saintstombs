@@ -1156,7 +1156,9 @@ Mytilene/Mitylene, Isle of Lesbos
 
 Mount Athos
 
-- Holy Monastery of Dionysiou
+- Holy Monastery of Dionysiou (40.1680° N, 24.2739° E)
+
+  - St. Areta/Arethas of Najran, prince/martyr, 10/24
 
   - St. Thomaίs of Alexandria, martyr for chastity, 4/14
 
@@ -1188,7 +1190,7 @@ Mount Athos
 
   - St. Alexander of Thessaloniki/Pydna, martyr, 3/14 (skull only
     
-Lavra of St. Athanasius
+- Lavra of St. Athanasius
 
   - St. Michael the Confessor of Synnada, bishop, 5/23 (skull)
 
@@ -1328,23 +1330,23 @@ Sts. Agape, Chionia, and Irene (possibly at Santorini/Thera/Thira)
 
 Tinos, Island of Tinos, South Aegean administrative region
 
-Παναγία Ευαγγελίστρια της Τήνου/Panagia Evangelistria/Our Lady of Tinos
+- Παναγία Ευαγγελίστρια της Τήνου/Panagia Evangelistria/Our Lady of Tinos
 
-Miraculous icon, 7/23
+  - Miraculous icon, 7/23
 
-Aelia /Plakilla Flaccilla 9/14
+  - Aelia/Plakilla Flaccilla 9/14
 
-Agapes, Nicomedia, 12/28
+  - Agapes, Nicomedia, 12/28
 
-Agathopedes, 4/4 Thessalonica
+  - Agathopedes, 4/4 Thessalonica
 
   - St. Albina, martyr, 12/16
 
-Alexander Akimetes, died @ Gomon, 2/23
+  - Alexander Akimetes, died @ Gomon, 2/23
 
   - Alexander of Gomon, Abbot, 1/15
 
-Alexander of Corinth, 11/24
+  - Alexander of Corinth, 11/24
 
   - Alexander, martyr, Salonica, Greece, 11/9
 
@@ -1360,11 +1362,9 @@ Alexander of Corinth, 11/24
 
   - St. Crescens, martyr, 3/10
 
-- St. Euthymius the Illuminator, abbot, 5/13 (possibly at Iviron monastery
-  on Mt. Athos)
+  - St. Euthymius the Illuminator, abbot, 5/13 (possibly at Iviron monastery on Mt. Athos)
 
-  - St. Peter of Mount Athos, first hermit on Mount Athos, 6/12 ("in the
-    year 969 they were transferred to the Thracian village of Photokami")
+  - St. Peter of Mount Athos, first hermit on Mount Athos, 6/12 (“in the year 969 they were transferred to the Thracian village of Photokami”)
 
 # Hungary
 
@@ -1378,10 +1378,9 @@ Buda
 
   - King St. Stephen, 9/2
 
-Budaszentlőrinc pálos kolostor
+- Budaszentlőrinc pálos kolostor
 
-  - Bl. László Báthory, monk, 2/27 (probably lost because of destruction by
-    the Turks)
+  - Bl. László Báthory, monk, 2/27 (probably lost because of destruction by the Turks)
 
   - Remete Szent Pál templom/St. Paul the Hermit
 
@@ -1399,16 +1398,13 @@ Budapest
 
   - Bl. István Sándor, SDB, martyr, 6/8 (skull only)
 
-- Karmelita templom és kolostor Budapest/Carmelite church and monastery
-  Budapest (Budapest, Huba u. 12)
+- Karmelita templom és kolostor Budapest/Carmelite church and monastery Budapest (Budapest, Huba u. 12)
 
-  - Ven. Kármeli Szűz Marcel/Marcel Boldizsár Marton, OCD, priest/high
-    school teacher, d. 5/29/1966
+  - Ven. Kármeli Szűz Marcel/Marcel Boldizsár Marton, OCD, priest/high school teacher, d. 5/29/1966
 
 - Farkasréti temető/Farkasrét cemetery
 
-  - Servant of God Margit Mária Mester, religious/foundress, d. 6/17/1961
-    (31. Parcellájába/plot 31)
+  - Servant of God Margit Mária Mester, religious/foundress, d. 6/17/1961 (31. Parcellájába/plot 31)
 
 - Kerepesi temetőben/Kerepesi Cemetery
 
@@ -1418,12 +1414,11 @@ Budapest
 
   - Ven. Sándor Bálint, layman, d. 5/10/1980
 
-Budapest, Rákoskeresztúr (Budapest\'s 17th district)
+Budapest, Rákoskeresztúr (Budapest’s 17th district)
 
 - Rákoskeresztúri új köztemető/New Cemetery (Budapest, Kozma u. 8-10)
 
-  - Bl. Sándor István/István Sándor, SDB, religious/martyr, d. 6/8/1953
-    (plot 301)
+  - Bl. Sándor István/István Sándor, SDB, religious/martyr, d. 6/8/1953 (plot 301)
 
 Császár, Komárom-Esztergom County
 
@@ -1443,13 +1438,11 @@ Esztergom, Esztergom district, Komárom-Esztergom County, Közép-Dunántúl/Cen
 
   - Servant of God József Mindszenty, cardinal, d. 5/6/1975
 
-  - St. Margaret of Hungary, OP, religious, 1/18 (relics only in the
-    cathedral treasury)
+  - St. Margaret of Hungary, OP, religious, 1/18 (relics only, in the cathedral treasury)
 
   - St. Marko Krizin (Križevčanin), martyr, 9/7
 
-  - Bl. Zoltán Lajos Meszlényi, auxiliary bishop/martyr of the communists,
-    3/4
+  - Bl. Zoltán Lajos Meszlényi, auxiliary bishop/martyr of the communists, 3/4
 
 Gyor/Győr/Raab, Győr district, Győr-Moson-Sopron County, Western Transdanubia region
 
@@ -1484,6 +1477,12 @@ Litér, Veszprem County, Central Transdanubia
 - Litéri temetőben/Local cemetery
 
   - Bl. Mária Magdolna Bódi, martyr, d. 3/23/1945
+
+Máriapócs/Pócs, Nyírbátori district, Szabolcs-Szatmár-Bereg County, Észak-Alföld/Northern Great Plain Region
+
+- Szent Mihály-templom/St. Michael the Archangel Greek Catholic Church (Kossuth tér 25)
+
+  - The weeping icon of Máriapócs (copy of the original; the original was taken to Vienna), 11/4 and 12/8
 
 Óbudavár, Veszprem County, western part of the country
 
@@ -5037,7 +5036,9 @@ Kiev
 
   - Relics of Ss. Helena and Constantine the Great (the latter revered by the Orthodox as a saint)
 
-- Києво-Печерська лавра/Kiev Caves Lavra/Orthodox Monastery of the Caves
+- Києво-Печерська лавра/Kiev Caves Lavra/Kiev Pechersk Lavra/Orthodox Monastery of the Caves
+
+  - St. Арета Наджранський/Areta/Arethas of Najran, prince/martyr, 10/24 (relics only)
 
   - St. Мойсей Угрин/Moses the Hungarian/Moses Uhrin, monk, 7/26
 
@@ -5128,6 +5129,12 @@ Partenit (Партенiт), Alushta Municipality, Crimea region
 - ??? (a church on the Ayu-Dag mountain)
 
   - St. John of the Goths, bishop, 6/26
+
+Riasne-Ruske/Рясне-Руське, Yavoriv district, Lviv oblast
+
+- Церква Святого Великомученика Димитрія/St. Demetrius Church Cemetery
+
+  - Bl. Oleksa Zarytsky, priest/martyr, 10/30
 
 Simferopol, Crimea
 
