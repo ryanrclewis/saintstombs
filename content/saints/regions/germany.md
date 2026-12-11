@@ -20,13 +20,11 @@ Aachen, Aachen district, Köln admin. region, North Rhine-Westphalia state
 
   - Reliquary with the arm of Bl. Charlemagne
 
-  - St. Anastasius of Antioch or Athanasius the Great, bishop, 4/20 (relic
-    only)
+  - St. Anastasius of Antioch or Athanasius the Great, bishop, 4/20 (relic only)
 
   - Ss. Catherine and Agnes (relics only)
 
-  - Ss. Corona and Leopardus, martyrs, 5/14 & 9/30, respectively (relics
-    housed in the same shrine)
+  - Ss. Corona and Leopardus, martyrs, 5/14 & 9/30, respectively (relics housed in the same shrine)
 
   - St. Felix of Nola or St. Felix of Martana (reliquary chest; the bodies of both are buried elsewhere, though)
 
@@ -51,6 +49,10 @@ Aachen, Aachen district, Köln admin. region, North Rhine-Westphalia state
 - Elisabethinnen-Mutterhaus am Preusweg/Elisabethinnen mother house on Preusweg
 
   - Servant of God Apollonia Radermecher, OSE, foundress, d. 12/31/1626 (Krypta der Klosterkirche)
+
+- Kind-Jesu-Kapelle/Chapel of the Child Jesus (Jakobstraße 19)
+
+  - Bl. Clara Fey, PIJ, foundress, 5/8 (former burial place; her cenotaph may still be here)
 
 - ???
 
@@ -93,8 +95,7 @@ Altötting, Oberbayern administrative region, Bayern/Bavaria state
 
 - Shrine of Our Lady of Altötting/Bruder Konrad Church (Kappellplatz 2a)
 
-  - St. Conrad of Parzham (née, Johann Hansel Birndorfer), OFM Cap.,
-    religious, 4/21
+  - St. Konrad von Parzham (née, Johann Hansel Birndorfer), OFM Cap., religious, 4/21
 
 Amorbach, Miltenberg District, Bayern/Bavaria state
 
