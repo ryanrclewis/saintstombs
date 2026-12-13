@@ -2,8 +2,7 @@
 
 Agno, Lugano District, Canton of Ticino
 
-- Chiesa dei Santi Giovanni Battista e Provino/Parish church of Ss. John
-  the Baptist and Provinus
+- Chiesa dei Santi Giovanni Battista e Provino/Parish church of Ss. John the Baptist and Provinus
 
   - St. Provino/Provinus of Como, bishop, 3/8 (a portion of his skull only)
 
@@ -15,7 +14,7 @@ Auw, Canton of Aargau
 
 Bad Zurzach, Zurzach district, Canton of Aargau
 
-Verenamünster
+- Verenamünster
 
   - St. Verena of Zurzach, anchoress, 9/1
 
@@ -23,12 +22,11 @@ Basel, Basel-Stadt Canton
 
 - Friedhof am Hörnli/Dr Friidhoof am Hörnli/Hörnli Cemetery
 
-  - Servant of God Adrienne von Speyr, laywoman/cofoundress/mystic, d.
-    9/17/1967
+  - Servant of God Adrienne von Speyr, laywoman/cofoundress/mystic, d. 9/17/1967
 
-Historisches Museum Basel
+- Historisches Museum Basel
 
-- St. Pantalus of Basel, bishop/martyr, 10/12 (bust reliquary)
+  - St. Pantalus of Basel, bishop/martyr, 10/12 (bust reliquary)
 
 Beinwil
 
@@ -52,18 +50,17 @@ Chur (aka, Coire in French and Coira in Italian), Grisons
 
 - Cathedral Museum
 
-- St. Placidus of Disentis, monk, 7/11 (reliquary bust)
+  - St. Placidus of Disentis, monk, 7/11 (reliquary bust)
 
-- St.-Luzi-Kirche/Church of St. Lucius
+  - St.-Luzi-Kirche/Church of St. Lucius
 
-- St. Lucius, bishop, 12/3 (his tomb only; in the crypt)
+  - St. Lucius, bishop, 12/3 (his tomb only; in the crypt)
 
   - St. Valentinian of Chur, bishop, 9/9
 
 - ???
 
-  - Bl. Adalgotto di Coira (aka, St. Adalgott II of Disentis) bishop, 10/3
-    (tomb lost to time)
+  - Bl. Adalgotto di Coira (aka, St. Adalgott II of Disentis) bishop, 10/3 (tomb lost to time)
 
   - St. Asimo (c. 450), St. Valentinian (530-48), St. Ursicinus
 
@@ -75,7 +72,7 @@ Constance
 
 Delémont, Canton of Jura or Bern
 
-Musée jurassien d'art et d'histoire
+- Musée jurassien d'art et d'histoire
 
   - St. Germanus of Granfelden, abbot/martyr, 2/21 (his staff only)
 
@@ -159,8 +156,7 @@ Geneva
 
 - ???
 
-  - St. Salonius/Salon/Salone/Saloine of Geneva, bishop, 9/29 (he died here,
-    but where is he buried; his relics are likely lost)
+  - St. Salonius/Salon/Salone/Saloine of Geneva, bishop, 9/29 (he died here, but where is he buried; his relics are likely lost)
 
 Granfield, Val Moutier
 
@@ -170,13 +166,13 @@ Granfield, Val Moutier
 
 Gruyères, Gruyère district, Fribourg canton
 
-Chartreuse de la Valsainte
+- Chartreuse de la Valsainte
 
   - Servant of God Charles Journet, cardinal/theologian, d. 4/15/1975
 
 Hergiswald, Kriens, Lucerne-Land district, Luzern Canton
 
-Wallfahrtskirche Hergiswald (absolutely beautiful)
+- Wallfahrtskirche Hergiswald (absolutely beautiful)
 
   - Bl. Hans (Johann) Wagner, hermit, 5/19
 
@@ -184,8 +180,7 @@ Schwarze Madonna/Black Madonna icon
 
 Ingenbohl, Schwyz district, Canton of Schwyz
 
-??? Possibly at the mother house of the Sisters of the
-Cross/Kreuzschwestern/Ingenbohler Schwestern/Sœurs de la charité de la
+- ??? Possibly at the mother house of the Sisters of the Cross/Kreuzschwestern/Ingenbohler Schwestern/Sœurs de la charité de la
 Sainte-Croix/Suore di carità della Santa Croce
 
   - Bl. Maria Teresa Scherer, SCSC, cofoundress, 6/16
@@ -200,11 +195,9 @@ Lausanne, Canton of Vaud
 
 - La cathédrale de Lausanne/Cathedral of Notre Dame of Lausanne
 
-  - St. Amadeus of Lausanne, bishop, 8/27 (might be missing since this is
-    now a Protestant church)
+  - St. Amadeus of Lausanne, bishop, 8/27 (might be missing since this is now a Protestant church)
 
-  - St. Protasius of Lausanne, bishop, 11/6 (might be missing since this is
-    now a Protestant church)
+  - St. Protasius of Lausanne, bishop, 11/6 (might be missing since this is now a Protestant church)
 
 - Church of Saint-Thyrse
 
@@ -226,8 +219,7 @@ Lucerne/Luzern, Canton of Lucerne
 
 Hofkirche Sankt Leodegar/Église Saint-Léger
 
-  - Servant of God Hans Urs von Balthasar, SJ, theologian/priest, d.
-    6/26/1988 (349, on the right in the arcade surrounding the church)
+  - Servant of God Hans Urs von Balthasar, SJ, theologian/priest, d. 6/26/1988 (349, on the right in the arcade surrounding the church)
 
 Mendrisio, district of Mendrisio, Canton of Ticino
 
@@ -238,6 +230,12 @@ Mendrisio, district of Mendrisio, Canton of Ticino
 - Church of St. Sisinio
 
   - Bl. Guglielmo della Torre, bishop of Como
+
+Neuchâtel, Neuchâtel Canton
+
+- Basilique Notre-Dame-de-l'Assomption de Neuchâtel/Basilica of Our Lady of the Assumption (Rue Abram-Louis-Breguet 5–11)
+
+- Servant of God Maurice Zundel, priest/writer, d. 8/10/1975
 
 Orselina, Locarno district, Canton of Ticino
 
