@@ -1,6 +1,6 @@
 # Italy
 
-Acerno, Province of Salerno, Calabria region
+Acerno, Province of Salerno, Campania region
 
 - Montevergine Abbey
 
@@ -755,16 +755,19 @@ Asti, Province of Asti, Piedmont region
 
 - Basilica di San Giovanni Bosco
 
-  - St. Giovanni/John Bosco, SDB, priest/founder, 1/31 (part of brain in a
-    reliquary)
+  - St. Giovanni/John Bosco, SDB, priest/founder, 1/31 (part of brain in a reliquary)
 
 - Santuario di San Giuseppe, Corso V. Alfieri 384, 14100 Asti, Italy
 
   - St. Giuseppe Marello, founder, 5/30
 
-San Pietro in Consavia (Borgo San Pietro neighborhood)
+- San Pietro in Consavia (Borgo San Pietro neighborhood)
 
   - St. Pietro il Contadino/Peter the Farmer/Peter of Asti, layman, 6/30
+
+- Cappella della Casa Generalizia delle Figlie di Nostra Signora della Pietà (Piazza Umberto Cagni, 3/Piazza Cagni, 3)
+
+  - Ven. Maria Teresa Camera, FMSP, foundress, d. 3/24/1894
 
 - ???
 
@@ -4807,6 +4810,12 @@ Gavardo, Province of Brescia, Lombardia region
 
   - Ven. Elisa Baldo Foresti, widow/cofoundress, d. 7/5/1926
 
+Gemona del Friuli, Province of Udine, Friuli-Venezia Giulia
+
+- Convento di Santa Maria degli Angeli
+
+  - Ven. Gregorio (née Ludovico) Fioravanti, OFM, priest, d. 1/23/1894
+
 Genazzano, Province of Rome, Lazio region
 
 - Basilica Shrine of Madonna del Buon Consiglio
@@ -6190,7 +6199,7 @@ Mercatello sul Metauro, Province of Pesaro e Urbino, Le Marche region
 
   - Ven. Maria Francesca (née Clemenza Adelaide) Cesira Ticchi, OSC Cap., religious, d. 6/20/1922 (might be at Monastero delle Clarisse Cappuccine/Sacro Cuore, via Santa Croce, 1/3)
 
-Mercato San Severino, Ciorani *frazione*, Province of Salerno, Campania
+Mercato San Severino, Ciorani *frazione*, Province of Salerno, Campania region
 
 - Chiesa della Santissima Trinità/Redemptorist Church of the Most Holy
   Trinity
@@ -6205,30 +6214,48 @@ Mereto di Tomba, Province of Udine, Friuli Venezia Giulia
   - Ven. Concetta Bertoli, TOSF, laywoman, d. 3/11/1956
 
 Mercogliano, Montevergine frazione, Province of Avellino, Campania region
+
 - Santuario di Montevergine
+
   - Madonna di Montevergine/Our Lady of Montevergine, 9/1
+
   - St. Giuliana of Nicomedia, virgin/martyr, 2/16
+
   - St. Guglielmo/William of Montevergine, OSB, hermit/abbot, 6/25
+
   - St. Modesto of Sardinia, deacon/martyr, 10/2
+
   - St. Tammaro/Tammarus of Campania, bishop, 9/1
+
   - Many urns with the relics of saints.
 
 - Casinese monastery
+
   - St. Costanza
+
   - Bl. Giulio di Nardo (aka, Giulio of Montevergine), monk (incorrupt), 7/8
+
   - King Manfred of Sicily (not a saint)
+
   - St. Luke the Evangelist (his arm)
 
 - Abbazia di Montevergine
 
+
   - Ss. Anania, Misaele, e Azaria (Abdenago, Misach, e Sidrach)/Ananias, Misael, and Azariah (Abednego, Meshach, and Shadrach), Old Testament figures, 12/17
+
   - St. Desiderius, lector/martyr, 9/7
+
   - St. Festus, deacon/martyr, 9/7
+
   - St. Guglielmo/William of Vercelli, abbot, 6/25
 
 - ???
+
   - St. Adeodato (Adeodatus) of Naples, bishop, 6/27
+
   - St. Costanzo of Capri, bishop, 5/14 (supposedly at the church of San Guglielmo; relics only; according to Wikipedia: “A reliquary at Montevergine contains a bone with the label "Ossa S. Costantio E.C." [Episcopus Confessor]”)
+
   - Servant of God Emilio Maria (née Giovanni) Colombo, OSB, priest, d. 4/25/2000
 
 Mesero, Metropolitan City of Milan, Lombardia region
@@ -7704,15 +7731,15 @@ Nepi, Province of Viterbo, Lazio region
 
 Nettuno, comune of the Metropolitan City of Rome, Lazio region
 
-- Sta. Maria della Grazie/ Pontifical Sanctuary of Santa Maria Goretti
+- Sta. Maria della Grazie/Pontifical Sanctuary of Santa Maria Goretti
+
+  - Nostra Signora delle Grazie/Our Lady of Ipswich statue (rescued from the destruction of Henry VIII and brought here)
 
   - St. Maria Goretti, child victim for chastity, 7/6
 
 - Cimitero di Nettuno/Nettuno cemetery
 
-  - Ven. Lorenzo dello Spirito Santo (née Egidio Marcelli), CP, priest, d.
-    10/14/1953 (tomba dei Padri e dei Religiosi Passionisti/tomb of the
-    Passionist priests and religious)
+  - Ven. Lorenzo dello Spirito Santo (née Egidio Marcelli), CP, priest, d. 10/14/1953 (tomba dei Padri e dei Religiosi Passionisti/tomb of the Passionist priests and religious)
 
 Niardo/Gnàrt, Province of Brescia, Lombardia region
 
@@ -8320,8 +8347,7 @@ Palermo
 
 - Cathedral/Duomo
 
-  - St. Christina Anicii of Bolsena, virgin martyr, 7/24 (head only; also
-    said to be in Milan's cathedral)
+  - St. Christina Anicii of Bolsena, virgin martyr, 7/24 (head only; also said to be in Milan's cathedral)
 
   - Bl. Giuseppe "Pino" Puglisi, priest martyred by the Mafia, 10/21
 
@@ -8337,8 +8363,7 @@ Palermo
 
 - Chiesa di Cristo Re (next to the Casa Madre delle Ancelle Missionarie di Cristo Re in the Uditore district)
 
-  - Ven. Maria Dolores di Cristo Re (née Maria Di Majo), foundress, d.
-    6/27/1967
+  - Ven. Maria Dolores di Cristo Re (née Maria Di Majo), foundress, d. 6/27/1967
 
 - Cuore Eucaristico di Gesù
 
@@ -8372,8 +8397,7 @@ Palermo
 
   - Bl. Elisabetta Amodei, consecrated woman, 2/4 & 9/21
 
-  - St. Gerardo Cagnoli, OFM, hermit/religious, 12/29 & 1/3 (probably Mt.
-    Etna, Sicily)
+  - St. Gerardo Cagnoli, OFM, hermit/religious, 12/29 & 1/3 (probably Mt. Etna, Sicily)
 
 - Chiesa di S. Francesco Saverio
 
@@ -8403,6 +8427,12 @@ Palermo
 
   - Servant of God Angelo Cantons Fornells, CMF, priest, d. 6/9/1967
 
+- Terre Rosse, Congregazione Femminile Suore Serve dei Poveri (Via Giacomo Cusmano, 47, Politeama/Libertà district)
+
+  - Bl. Giacomo Cusmano, priest, 3/14
+
+  - Ven. Vincenzina Cusmano, SdP, religious, d. 2/2/1894
+
 - Orthodox Cathedral
 
   - St. Nicodemus, bishop
@@ -8422,8 +8452,6 @@ Palermo
 - ???
 
   - Servant of God Angelo Cantons Fornells, priest, d. 6/9/1967
-
-  - Bl. Giacomo Cusmano, priest, 3/14
 
   - Servant of God Maria Stella (née Teresa) Purpura, FMC, religious, d. 6/24/1945 (she died here, but where is she buried?)
 
@@ -10133,8 +10161,7 @@ Sacrament
 
   - Ven. Maria Oliva Bonaldo, foundress, d. 7/10/1976
 
-- La catacomba di Aproniano/Catacombs of Aproniano/Catacomb of Via
-  Latina (Via Cesare Correnti, near Via Latina, in the modern district
+- La catacomba di Aproniano/Catacombs of Aproniano/Catacomb of Via Latina (Via Cesare Correnti, near Via Latina, in the modern district
   of Appio-Latino, southeast of Rome)
 
   - St. Eugenia, martyr, 12/25, probably at Apronianus cemetery on the Via Latina
@@ -10379,6 +10406,10 @@ the Child Jesus
 
   - Bl. Maria Pierina (née Giuseppina Maria) de Micheli, FIC, religious/visionary, 7/26
 
+- Istituto Suore Figlie della Divina Provvidenza (Via Luigi Galvani, 51) 
+
+  - Ven. Maria Elena Bettini, foundress, d. 12/21/1894
+
 - Casa Madre/Motherhouse for the Figlie di Sant'Anna Madre di Maria Immacolata (Via Merulana, 177)
 
   - Bl. Anna Rosa (née Maria Benedetta) Gattorno Custo, widow/foundress, 5/6
@@ -10429,8 +10460,7 @@ the Child Jesus
 
   - St. Francis Xavier, SJ, missionary (arm only)
 
-  - St. Giuseppe Maria Pignatelli, SJ, priest, 11/15 (under the altar of
-    the Chapel of the Passion)
+  - St. Giuseppe Maria Pignatelli, SJ, priest, 11/15 (under the altar of the Chapel of the Passion)
 
   - Servant of God Pedro Arrupe Gondra, SJ, priest, d. 2/5/1991
 
@@ -10447,8 +10477,7 @@ the Child Jesus
 
 - Chiesa del Signore Gesù Divin Maestro
 
-  - Ven. Orsola "Maria Scholastica della Divina Provvidenza" Rivata,
-    religious/cofoundress, d. 3/24/1987
+  - Ven. Orsola "Maria Scholastica della Divina Provvidenza" Rivata, religious/cofoundress, d. 3/24/1987
 
 - Santi XII Apostoli
 
@@ -10464,15 +10493,13 @@ the Child Jesus
 
 - Sant'Adriano
 
-  - Ss. Maris, Martha, Audifax, and Abachum (Abachus), martyrs (part of
-    them)
+  - Ss. Maris, Martha, Audifax, and Abachum (Abachus), martyrs (part of them)
 
   - Ss. Nereus and Achille, martyrs,
 
-- Sant'Adriano al Foro
+- Sant’Adriano al Foro
 
-  - Ss. Marius and Martha, spouses, Audifax and Abachum, brothers, all of
-    Persia, martyrs, 1/19 (relics only)
+  - Ss. Marius and Martha, spouses, Audifax and Abachum, brothers, all of Persia, martyrs, 1/19 (relics only)
 
 - Sta. Agnese in Agone (in the Piazza Navona)
 
@@ -10767,8 +10794,7 @@ Oratorio di Sant'Andrea al Celio/Santi Andrea e Gregorio al Celio
 
 - San Giorgio in Velabro
 
-  - St. Anastasius the Priest, martyr, 8/13 (disputed with St. Catherine's
-    Monastery on Mt. Sinai in Egypt)
+  - St. Anastasius the Priest, martyr, 8/13 (disputed with St. Catherine’s Monastery on Mt. Sinai in Egypt)
 
 - San Giovanni Battiste dei Fiorentini
 
@@ -11005,20 +11031,17 @@ Santa Maria Maggiore
 
   - Ss. Anastasia and Basilissa of Rome, martyrs, 4/15
 
-- Chiesa di Santa Maria della Pace ai Parioli/Our Lady of Peace (Bruno
-  Buozzi 75)
+- Chiesa di Santa Maria della Pace ai Parioli/Our Lady of Peace (Bruno Buozzi 75)
 
   - Bl. Álvaro del Portillo Díez de Sollano, Opus Dei prelate, 5/12
 
-  - Servant of God Dora del Hoyo (Salvadora Onorata del Hoyo Alonso),
-    laywoman/Opus Dei member, d. 1/18/2004
+  - Servant of God Dora del Hoyo (Salvadora Onorata del Hoyo Alonso), laywoman/Opus Dei member, d. 1/18/2004
 
   - St. Josemaría Escrivá de Balaguer y Albás, founder, 6/26
 
 - Chiesa di Santa Maria del Priorato
 
-  - Servant of God Andrew Bertie, Grand Master, Order of Malta, d.
-    2/7/2008
+  - Servant of God Andrew Bertie, Grand Master, Order of Malta, d. 2/7/2008
 
 - Sta. Maria Regina degli Apostoli alla Montagnola
 
@@ -11026,8 +11049,7 @@ Santa Maria Maggiore
 
   - Bl. Timoteo (née Giuseppe) Giaccardo, SSP, priest, 1/24
 
-  - Ven. Tecla (née Maria Teresa) Merlo, SSP, religious/cofoundress, d.
-    2/5/1964
+  - Ven. Tecla (née Maria Teresa) Merlo, SSP, religious/cofoundress, d. 2/5/1964
 
 - Santa Maria della Scala (Piazza della Scala, 23)
 
@@ -11134,8 +11156,7 @@ Santa Maria Maggiore
 
   - Ven. Glicerio Landriani de Cristo, SchP, religious, d. 2/15/1618
 
-  - Bl. Pietro della Natività della Beata Vergine Maria (née Pietro
-    Casini), SchP, teacher/religious, 10/17
+  - Bl. Pietro della Natività della Beata Vergine Maria (née Pietro Casini), SchP, teacher/religious, 10/17
 
 - San Paolo alle Tre Fontane
 
@@ -11201,8 +11222,7 @@ Santa Maria Maggiore
 
   - Ss. Mark and Marcellian, 6/18
 
-  - Ss. Marius and Martha, spouses, Audifax and Abachum, brothers, all of
-    Persia, martyrs, 1/19 (relics only)
+  - Ss. Marius and Martha, spouses, Audifax and Abachum, brothers, all of Persia, martyrs, 1/19 (relics only)
 
   - St. Maurus the Martyr, convert/martyr, 12/3
 
@@ -11425,18 +11445,15 @@ Santa Maria Maggiore
 
 - Santuario della Madonna del Divino Amore/Santuario Divino Amoro/Shrine of Divine Love (Via del Santuario)
 
-  - Bl. Luigi and Maria Beltrame Quattrocchi, married couple, 11/25 (8/26
-    for Maria)
+  - Bl. Luigi and Maria Beltrame Quattrocchi, married couple, 11/25 (8/26 for Maria)
 
-- Chiesa del Cuore Immacolato di Maria annexed to Suore Francescane
-  Missionarie del Cuore Immacolato di Maria
+- Chiesa del Cuore Immacolato di Maria annexed to Suore Francescane Missionarie del Cuore Immacolato di Maria
 
   - Bl. Maria Caterina Troiani, foundress, 5/6
 
 - Cappella Madonna della Consolazione (Piazza dei Caduti sul Lavoro, 27)
 
-  - Servant of God Jenaro del Sagrado Corazón de Jesús (née Jenaro
-    Fernández Echeverría), OAR, priest, d. 7/3/1972
+  - Servant of God Jenaro del Sagrado Corazón de Jesús (née Jenaro Fernández Echeverría), OAR, priest, d. 7/3/1972
 
 - Tre Fontane Grotto/Sanctuary of the Virgin of the Revelation (Via Laurentina, 400; across the street from Tre Fontane Monastery)
 
@@ -11524,8 +11541,7 @@ Santa Maria Maggiore
 
   - St. Bonus (aka, Bono), martyr, 8/1
 
-  - Servant of God Carolina Mancinelli Scampone, T.O.C.s, laywoman, d.
-    2/5/1951
+  - Servant of God Carolina Mancinelli Scampone, T.O.C.s, laywoman, d. 2/5/1951
 
   - St. Cassian, martyr, 3/26
 
@@ -11539,19 +11555,15 @@ Santa Maria Maggiore
 
   - St. Crispianus, martyr, 10/25
 
-  - St. Crispinus (aka, Crispin), martyr, 10/25 (different than the one
-    above)
+  - St. Crispinus (aka, Crispin), martyr, 10/25 (different than the one above)
 
   - St. Crispus, priest-martyr, 8/18
 
-  - Ss. Chrysanthus and Daria, martyrs, (buried on the New Salarian Way
-    outside Rome), 10/25
+  - Ss. Chrysanthus and Daria, martyrs, (buried on the New Salarian Way outside Rome), 10/25
 
   - St. Didorus, martyr, 12/1
 
-  - Ven Diomira Ludovica Romana (Madre Margherita) Crispi, foundress, d.
-    6/18/1974 (buried "not far from the Major Basilica of San Giovanni in
-    Laterano")
+  - Ven Diomira Ludovica Romana (Madre Margherita) Crispi, foundress, d. 6/18/1974 (buried “not far from the Major Basilica of San Giovanni in aterano”)
 
   - St. Dionysius, martyr, 5/12
 
@@ -11559,8 +11571,7 @@ Santa Maria Maggiore
 
   - St. Edmund Campion, martyr, 12/1 (relic only)
 
-  - Ven. Egidio Giuseppe dei Ss. Cuori (née Severino Malacarne), CP, priest,
-    d. 11/29/1953
+  - Ven. Egidio Giuseppe dei Ss. Cuori (née Severino Malacarne), CP, priest, d. 11/29/1953
 
   - Ven. Elisa Giambelluca, math teacher/principal, d. 7/5/1986 (probably buried elsewhere)
 
@@ -11572,8 +11583,7 @@ Santa Maria Maggiore
 
   - St. Fabiola of Rome, physician/laywoman, 12/27
 
-  - St. Faustinus, martyr, (likely fictitious), martyr, 2/15 (possibly at
-    the Church of Sant'Angela Merici in Brescia)
+  - St. Faustinus, martyr, (likely fictitious), martyr, 2/15 (possibly at the Church of Sant’Angela Merici in Brescia)
 
   - St. Faustinus & 45 Companions, martyrs, 2/17
 
@@ -11631,8 +11641,7 @@ Santa Maria Maggiore
 
   - St. Prosper of Aquitaine, Church Father, 6/25 & 7/7 (died here but no one knows where his tomb is)
 
-  - St. Restitutus/Restituto of Rome, martyr, 5/27 & 5/29 & 6/11 (on the
-    Via Nomentana)
+  - St. Restitutus/Restituto of Rome, martyr, 5/27 & 5/29 & 6/11 (on the Via Nomentana)
 
   - Bl. Rodolfo Acquaviva, SJ, priest/martyr, 2/4 (arm only; at the Jesuit house)
 
@@ -11664,6 +11673,8 @@ Santa Maria Maggiore
 
   - Servant of God Teresa (née Sivilli) Ugenti, laywoman, d. 5/21/1984
 
+  - Servant of God Teresa Maria Capaccioni, SOM, religious, d. 10/5/1894
+
   - Servant of God Umberto Terenzi, priest, d. 1/3/1974
 
   - Servant of God Urbano Barberini, young layman, d. 4/4/1947 (could be buried in Castelgandolfo)
@@ -11678,8 +11689,7 @@ Rome (Garbatella urban zone), Metropolitan City of Rome, Lazio region
 
   - Servant of God Maria Chiara di San Francesco (née Guidobaldina Kuefstein), OSC Cap, d. 3/15/1933
 
-Rome (Prenestino-Centocelle district), Metropolitan City of Rome, Lazio
-region
+Rome (Prenestino-Centocelle district), Metropolitan City of Rome, Lazio region
 
 - Cappella delle Casa Madre Cappella delle Suore Benedettine di Carità (Via Tor de' Schiavi 116)
 
@@ -13969,14 +13979,13 @@ Turin (Torino)
 
 - Casa Madre Congregazione dei Suore Sant'Anna (Via della Consolata, 20)
 
-  - Bl. Maria Enrichetta (Caterina) Dominici, religious, 2/21
+  - Bl. Maria Enrichetta (née Anna Caterina) Dominici, religious, 2/21
 
 - Casa Generalizia Istituto del Famulato Cristiano (Via Lomellina 44)
 
   - Ven. Adolfo Barberis, priest/founder, d. 9/24/1967
 
-- Convento della Madonna degli Angeli/Chiesa della Madonna degli Angeli/Our Lady of the Angels (at the corner of Via Cavour and Via Carlo
-  Alberto)
+- Convento della Madonna degli Angeli/Chiesa della Madonna degli Angeli/Our Lady of the Angels (at the corner of Via Cavour and Via Carlo Alberto)
 
   - Bl. Bonaventura Relli di Palazzolo, OFM Conv., evangelist, 10/2
 
