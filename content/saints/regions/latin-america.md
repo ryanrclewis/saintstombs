@@ -20,7 +20,7 @@ Apóstoles, Province of Misiones
 
 Buenos Aires, Ciudad Autónoma de Buenos Aires, Capital Federal
 
-- El templo de Jesús Sacramentado or Santuario Jesús Sacramentado
+- El templo de Jesús Sacramentado/Templo y Santuario Jesús Sacramentado/Santuario Eucarístico Jesús Sacramentado/Church of Jesus in the Blessed Sacrament (Av. Corrientes 4433 in the Almagro neighborhood)
 
   - Ven. María Benita Arias, foundress, d. 9/25/1894
 
