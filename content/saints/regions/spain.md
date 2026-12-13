@@ -4355,11 +4355,9 @@ Madrid
 
 	- Bl. Antolín Pablos Villanueva, OSB (Sacristía de los Mártires/sacristy of the martyrs)
 
-  - Bl. José Antón Gómez, OSB, prior/martyr, 9/25 (Sacristía de los
-    Mártires/sacristy of the martyrs)
+  - Bl. José Antón Gómez, OSB, prior/martyr, 9/25 (Sacristía de los Mártires/sacristy of the martyrs)
 
-  - Bl. Luis Vidaurrázaga González, OSB, priest/martyr, 12/31 (Sacristía de
-    los Mártires/sacristy of the martyrs)
+  - Bl. Luis Vidaurrázaga González, OSB, priest/martyr, 12/31 (Sacristía de los Mártires/sacristy of the martyrs)
 
 	- Bl. Rafael Alcocer Martínez, OSB (Sacristía de los Mártires/sacristy of   the martyrs)
 
@@ -4367,17 +4365,13 @@ Madrid
 
   - St. Pezenne, virgin/confessor, 6/26 (buried in one of the chapels)
 
-- Abadía de la Santa Cruz del Valle de los Caídos/Abbey of the Holy Cross
-  of the Valley of the Fallen
+- Abadía de la Santa Cruz del Valle de los Caídos/Abbey of the Holy Cross of the Valley of the Fallen (Carretera de Guadarrama – El Escorial, s/n)
 
-  - Bl. Josefa María (née Carmen) Barrera Izaguirre, VSM, religious/martyr,
-    11/18
+  - Bl. Josefa María (née Carmen) Barrera Izaguirre, VSM, religious/martyr, 11/18
 
-  - Bl. María Angela (née Martina) Olaizola Garagarza, VSM,
-    religious/martyr, 11/23
+  - Bl. María Angela (née Martina) Olaizola Garagarza, VSM, religious/martyr, 11/23
 
-  - Bl. Maria Cecilia (née Felícitas) Cendoya Araquistain, VSM,
-    religious/martyr, 11/18
+  - Bl. Maria Cecilia (née Felícitas) Cendoya Araquistain, VSM, religious/martyr, 11/18
 
 - Colegio del Pilar (Calle de Castelló, 56)
 
@@ -6100,6 +6094,10 @@ Palma de Mallorca, Mallorca Island, Islas Baleares
     (Since the tomb is closed within the cloistered Monastery of St. Teresa
     of Jesus, it is not possible to enter to visit it and pray before it,
     but you may write prayer intentions and give it to the nuns.)
+
+- Congregación de Agustinas Hermanas del Amparo/Residencia Sebastián Gili Vives – Casa Madre (Calle Sant Gaietà, 5-8)
+
+	- Ven. Sebastià Gili Vives, priest/founder, d. 9/11/1894
 
 - Colegio Madre Alberta/Col·legi Mare Alberta (carrer de la Puresa, 12/calle Pureza, 12)
 
