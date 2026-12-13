@@ -189,6 +189,12 @@ Schiedam, Province of South Holland
 
   - St. Lidwina/Liduina of Schiedam, crippled lay mystic, 4/14
 
+Simpelveld, Province of Limburg
+
+- Zusters van het Arme Kind Jezus/Kloosterkerk van Maria Boodschap/Monastery Church of the Annunciation (Huize Loreto)(Kloosterstraat 68)
+
+  - Bl. Clara Fey, PIJ, foundress, 5/8 (former burial place; her cenotaph may still be here; her former tomb is still a pilgrimage site)
+
 Sint Odiliënberg, Central Limburg
 
 - Basiliek van de H.H. Wiro, Plechelmus en Otgerus
